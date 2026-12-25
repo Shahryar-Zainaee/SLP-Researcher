@@ -6,9 +6,9 @@
 
 <!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width, initial-scale=1"><title>OhCite! Reference library</title>
 <style>
-*{box-sizing:border-box}body{margin:0;color:#182b44;font:16px/1.48 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;--blue:#1964c7;--line:#dce6f2;--muted:#576e8b}button,input,select,textarea{font:inherit;color:inherit}button,select{cursor:pointer}button,.line,header,.brand,label.pick{display:flex;align-items:center;gap:9px}button,select,input,textarea,.search,label.pick{border:1px solid #ceddf0;background:white;border-radius:9px;padding:10px 14px;font-size:14px}button{font-weight:550;justify-content:center;white-space:nowrap}button:hover,label.pick:hover{background:#edf5ff}button:disabled{opacity:.45;cursor:default}button.primary{background:var(--blue);color:white;border-color:transparent}button.primary:hover{background:#114caa}svg{width:18px;height:18px;flex:none;vertical-align:middle}button.flat{border:0;background:transparent;padding:7px;color:var(--muted)}button.flat:hover{background:#deedff;color:var(--blue)}aside{position:fixed;inset:0 auto 0 0;width:246px;background:#f1f7ff;border-right:1px solid var(--line);display:flex;flex-direction:column;padding:22px 17px 18px;overflow:auto}.brand{font: bold 32px Georgia;letter-spacing:-1px;margin:0 12px 22px;color:#123568}.brand svg{width:34px;height:36px}aside button.nav{width:100%;border:none;background:none;color:#435a78;justify-content:start;font-size:15px;font-weight:500;gap:12px;padding:9px 13px;margin:3px 0}aside button.nav:hover{background:#e2efff}aside button.active{background:#d8eaff;color:#144da3;font-weight:600}.fill{flex:1;min-width:0}.nav span{text-overflow:ellipsis;overflow:hidden;text-align:left}small,.sub{font-size:13px;color:var(--muted);font-weight:400}.cap{font-size:12px;font-weight:650;text-transform:uppercase;letter-spacing:1.35px;color:#586e8c;padding:0 12px}.groups{margin:16px 0 6px;padding-right:6px}.foot{border-top:1px solid #d6e5f7;margin-top:25px;padding-top:13px}.privacy{margin:16px 13px 0;font-size:13px;color:#556b8a}main{margin-left:246px;padding:39px clamp(24px,4vw,76px);max-width:1570px}h1,h2,p{margin:0}h1{font:normal 36px Georgia;letter-spacing:-1.1px;overflow-wrap:anywhere}h2{font:normal 26px Georgia}header{gap:12px;margin-bottom:29px}.search{padding:0 14px;color:#576e8b;display:flex;align-items:center;gap:9px}.search input{width:100%;border:0;outline:none;padding:11px 0;color:#203655}.search:focus-within{border-color:var(--blue)}select{appearance:none;padding-right:35px;background:white url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 16 16'%3E%3Cpath d='M4 6l4 4 4-4' fill='none' stroke='%23455b5c' stroke-width='1.5'/%3E%3C/svg%3E") no-repeat right 12px center}.bar{margin-bottom:21px}.row{display:grid;align-items:center;grid-template-columns:22px minmax(0,1fr) 65px 34px 36px;gap:14px;border-bottom:1px solid var(--line);padding:19px 10px}.row.head{padding:11px 10px;color:#556c8b;font-size:13px;background:#f4f8fe;border-radius:7px 7px 0 0;font-weight:550}.row:not(.head):hover,.selected{background:#f7fbff}input[type=checkbox]{accent-color:#1964c7;width:16px;height:16px;margin:0;cursor:pointer}.paper{display:block;white-space:normal;text-align:left;border:0;background:none;padding:0;overflow-wrap:anywhere;font-size:16px;line-height:1.4}.paper:hover{background:none;color:var(--blue)}.by{display:block;font-size:14px;color:#536985;font-weight:400;margin-top:5px}.year{font-size:14px}.gold svg{fill:#e9ae46;color:#d99a33}.hint{color:#536b86;font-size:14px;margin-top:7px}.hint button{display:inline;padding:0 4px;font-size:13px;color:var(--blue);border:none;text-decoration:underline;background:none}.empty{text-align:center;padding:70px 5px;color:#586e89}.empty h2{color:#253b57;margin:12px 0}.empty button{margin:22px auto}.empty svg{width:34px;height:34px}dialog{border:none;padding:26px;border-radius:16px;margin:auto;color:inherit;width:min(540px,94vw);max-height:90dvh;box-shadow:0 25px 80px #122a5830}dialog::backdrop{background:#10253555}dialog header{margin-bottom:18px}dialog input:not([type=checkbox]),textarea,dialog select{width:100%;margin-top:5px}textarea{resize:vertical}label{display:block;font-size:14px;font-weight:550;margin:13px 0}label.pick{padding:23px;justify-content:center;border:1px dashed #83b4ef;background:#f5faff;color:#1856ad;cursor:pointer}footer{display:flex;gap:9px;justify-content:end;margin-top:20px;flex-wrap:wrap}#msg{background:#163466;color:white;position:fixed;bottom:22px;left:50%;transform:translateX(-50%);border-radius:9px;padding:12px 18px;z-index:5;font-size:14px}#msg:empty{display:none}.danger{color:#ad3939}.preview{background:#f1f7ff;padding:14px;border-radius:8px;font-size:15px;overflow-wrap:anywhere;margin:12px 0}.preview p+p{margin-top:14px}#menu{display:none}.wrap{flex-wrap:wrap}.action{margin:12px 0}.short{max-width:46%}
+*{box-sizing:border-box}body{margin:0;color:#182b44;font:16px/1.48 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;--blue:#1964c7;--line:#dce6f2;--muted:#576e8b}button,input,select,textarea{font:inherit;color:inherit}button,select{cursor:pointer}button,.line,header,.brand,label.pick{display:flex;align-items:center;gap:9px}button,select,input,textarea,.search,label.pick{border:1px solid #ceddf0;background:white;border-radius:9px;padding:10px 14px;font-size:14px}button{font-weight:550;justify-content:center;white-space:nowrap}button:hover,label.pick:hover{background:#edf5ff}button:disabled{opacity:.45;cursor:default}button.primary{background:var(--blue);color:white;border-color:transparent}button.primary:hover{background:#114caa}svg{width:18px;height:18px;flex:none;vertical-align:middle}button.flat{border:0;background:transparent;padding:7px;color:var(--muted)}button.flat:hover{background:#deedff;color:var(--blue)}aside{position:fixed;inset:0 auto 0 0;width:246px;background:#f1f7ff;border-right:1px solid var(--line);display:flex;flex-direction:column;padding:22px 17px 18px;overflow:auto}.brand{font: bold 32px Georgia;letter-spacing:-1px;margin:0 12px 22px;color:#123568}.brand svg{width:34px;height:36px}aside button.nav{width:100%;border:none;background:none;color:#435a78;justify-content:start;font-size:15px;font-weight:500;gap:12px;padding:9px 13px;margin:3px 0}aside button.nav:hover{background:#e2efff}aside button.active{background:#d8eaff;color:#144da3;font-weight:600}.fill{flex:1;min-width:0}.nav span{text-overflow:ellipsis;overflow:hidden;text-align:left}small,.sub{font-size:13px;color:var(--muted);font-weight:400}.cap{font-size:12px;font-weight:650;text-transform:uppercase;letter-spacing:1.35px;color:#586e8c;padding:0 12px}.groups{margin:16px 0 6px;padding-right:6px}.foot{border-top:1px solid #d6e5f7;margin-top:25px;padding-top:13px}.privacy{margin:16px 13px 0;font-size:13px;color:#556b8a}main{margin-left:246px;padding:39px clamp(24px,4vw,76px);max-width:1570px}h1,h2,p{margin:0}h1{font:normal 36px Georgia;letter-spacing:-1.1px;overflow-wrap:anywhere}h2{font:normal 26px Georgia}header{gap:12px;margin-bottom:29px}.search{padding:0 14px;color:#576e8b;display:flex;align-items:center;gap:9px}.search input{width:100%;border:0;outline:none;padding:11px 0;color:#203655}.search:focus-within{border-color:var(--blue)}select{appearance:none;padding-right:35px;background:white url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 16 16'%3E%3Cpath d='M4 6l4 4 4-4' fill='none' stroke='%23455b5c' stroke-width='1.5'/%3E%3C/svg%3E") no-repeat right 12px center}.bar{margin-bottom:21px}.row{display:grid;align-items:center;grid-template-columns:22px minmax(0,1fr) 65px 34px 36px;gap:14px;border-bottom:1px solid var(--line);padding:19px 10px}.row.head{padding:11px 10px;color:#556c8b;font-size:13px;background:#f4f8fe;border-radius:7px 7px 0 0;font-weight:550}.row:not(.head):hover,.selected{background:#f7fbff}input[type=checkbox]{accent-color:#1964c7;width:16px;height:16px;margin:0;cursor:pointer}.paper{display:block;white-space:normal;text-align:left;border:0;background:none;padding:0;overflow-wrap:anywhere;font-size:16px;line-height:1.4}.paper:hover{background:none;color:var(--blue)}.by{display:block;font-size:14px;color:#536985;font-weight:400;margin-top:5px}.year{font-size:14px}.gold svg{fill:#e9ae46;color:#d99a33}.hint{color:#536b86;font-size:14px;margin-top:7px}.hint button{display:inline;padding:0 4px;font-size:13px;color:var(--blue);border:none;text-decoration:underline;background:none}.empty{text-align:center;padding:70px 5px;color:#586e89}.empty h2{color:#253b57;margin:12px 0}.empty button{margin:22px auto}.empty svg{width:34px;height:34px}dialog{border:none;padding:26px;border-radius:16px;margin:auto;color:inherit;width:min(540px,94vw);max-height:90dvh;box-shadow:0 25px 80px #122a5830}dialog::backdrop{background:#10253555}dialog header{margin-bottom:18px}dialog input:not([type=checkbox]),textarea,dialog select{width:100%;margin-top:5px}textarea{resize:vertical}label{display:block;font-size:14px;font-weight:550;margin:13px 0}label.pick{padding:23px;justify-content:center;border:1px dashed #83b4ef;background:#f5faff;color:#1856ad;cursor:pointer}footer{display:flex;gap:9px;justify-content:end;margin-top:20px;flex-wrap:wrap}#msg{background:#163466;color:white;position:fixed;bottom:22px;left:50%;transform:translateX(-50%);border-radius:9px;padding:12px 18px;z-index:5;font-size:14px}#msg:empty{display:none}.danger{color:#ad3939}.preview{background:#f1f7ff;padding:14px;border-radius:8px;font-size:15px;overflow-wrap:anywhere;margin:12px 0}.preview p+p{margin-top:14px}.wrap{flex-wrap:wrap}.action{margin:12px 0}.short{max-width:46%}
 @media(max-width:960px){aside{width:213px}main{margin-left:213px;padding:30px 22px}.row{gap:8px}h1{font-size:30px}}
-@media(max-width:800px){aside{display:none}aside.open{display:flex;z-index:3;box-shadow:0 0 0 100vw #17253555;width:255px}main{margin:0;padding:22px 16px}#menu{display:flex}header{gap:6px;flex-wrap:wrap;margin-bottom:19px}h1{font-size:26px}header button{padding:10px}.row{grid-template-columns:18px minmax(0,1fr) 39px 30px 30px;padding:15px 2px;gap:5px}.bar{flex-wrap:wrap}.bar .search{flex-basis:100%}.bar select{flex:1;min-width:0}.paper{font-size:15px}.by{font-size:13px}.row.head{padding:9px 2px}.long{display:none}dialog{padding:20px}.action{flex-wrap:wrap}.hint{font-size:13px}}
+@media(max-width:800px){aside{display:none}main{margin:0;padding:22px 16px}header{gap:6px;flex-wrap:wrap;margin-bottom:19px}h1{font-size:26px}header button{padding:10px}.row{grid-template-columns:18px minmax(0,1fr) 39px 30px 30px;padding:15px 2px;gap:5px}.bar{flex-wrap:wrap}.bar .search{flex-basis:100%}.bar select{flex:1;min-width:0}.paper{font-size:15px}.by{font-size:13px}.row.head{padding:9px 2px}.long{display:none}dialog{padding:20px}.action{flex-wrap:wrap}.hint{font-size:13px}}
 #records{max-height:27dvh;overflow:auto}#records label{padding:9px 0;margin:0;border-bottom:1px solid var(--line)}#records label:hover{background:#f3f8ff}#records small{display:block;margin-top:3px}#import .long,#add .long{margin-left:-5px}@media(max-width:1080px){#import .long,#add .long{display:none}} .groupRow{gap:0}.groupRow .nav{flex:1;min-width:0;padding:7px 9px}.groupRow .trash{padding:7px;color:#647fa0}.trash:hover{color:#ad3939!important;background:#fceeee!important}.trash svg{width:15px;height:15px}.groupRow .nav svg{color:#287bd3}.action{flex-wrap:wrap;position:sticky;top:0;background:white;padding:9px 0;z-index:1}.action button{padding:8px 11px}.action small{min-width:75px}.chip{display:inline-block;margin:7px 5px 0 0;background:#e3f0ff;color:#1d559b;font-size:12px;padding:3px 8px;border-radius:6px;font-weight:500;max-width:100%;overflow-wrap:anywhere}.options{max-height:32vh;overflow:auto}.options label{padding:8px 4px;border-bottom:1px solid var(--line);margin:0;overflow-wrap:anywhere}h3{font-size:15px;margin:20px 0 5px}aside>*{flex-shrink:0}aside>.fill{min-height:10px}.foot{margin-top:12px}.groups{margin:12px 0 2px}aside button.nav{padding:7px 11px}
 .dupCard{display:flex;align-items:flex-start;gap:12px;padding:14px;border:1px solid var(--line);border-radius:10px;cursor:pointer;overflow-wrap:anywhere}.dupCard:has(input:checked){background:#edf5ff;border-color:var(--blue)}dialog .dupCard input[type=radio]{width:auto;margin-top:4px;flex:none;accent-color:var(--blue)}.dupCard span{min-width:0}.dupCard small{display:block;margin-top:5px}aside{overflow:hidden;padding-bottom:10px}.sideScroll{flex:1 1 auto;min-height:0;overflow-y:auto;display:flex;flex-direction:column;scrollbar-width:thin}.sideScroll>*{flex-shrink:0}.sideScroll>.fill{flex:1 0 10px}aside button.restart{color:#a52c3b;margin:10px 0 0;padding:11px 12px;border-top:1px solid #d6e5f7;border-radius:0}aside button.restart:hover{background:#fff0f2;border-radius:8px}.brand{font-size:30px}.privacy{margin-bottom:8px}button:focus-visible{outline:2px solid #1964c7;outline-offset:-2px}.credit{font-size:12px;color:#516886;line-height:1.5;text-align:center;margin-top:5px}.groups.cap{font-size:12px;letter-spacing:.45px!important;padding-left:0!important}.groups.cap button.flat:last-child{padding:3px}.apaPreview{border:1px solid #ceddf0;border-radius:8px;padding:14px;max-height:43dvh;overflow:auto;overflow-wrap:anywhere;margin:12px 0;user-select:text}.apaPreview p{white-space:normal}.apaPreview a{color:#134d99}#apaNote{font-size:13px;color:#546682}dialog:has(.apaPreview){width:min(680px,95vw)}html{box-sizing:border-box;-webkit-text-size-adjust:100%}
 main,dialog,header,footer,.line,.bar,.paper,.row>*{min-width:0}
@@ -37,7 +37,7 @@ dialog select{overflow:hidden;text-overflow:ellipsis}
 #msg{max-width:92vw;overflow-wrap:anywhere}
 #side .sideScroll{min-width:0}
 #side .nav{min-width:0}
-#hideSide{display:none}
+
 #records{max-height:27vh}
 .dupCard,.apaPreview{min-width:0}
 .apaPreview{max-height:43vh}
@@ -45,17 +45,17 @@ dialog select{overflow:hidden;text-overflow:ellipsis}
 @media(min-width:1800px){main{max-width:1850px;padding-inline:5vw}}
 @media(max-width:1080px){.bar{flex-wrap:wrap}.bar .search{flex-basis:100%}.bar select{flex:1;min-width:0}}
 @media(max-width:800px){
-aside.open{width:min(290px,95vw)}
-#hideSide{display:flex;margin-left:auto}
+
+
 dialog>header{top:-20px}
 #form footer{bottom:-20px}
 dialog input:not([type=checkbox]),dialog select,textarea,.search input{font-size:16px}
-main>header{row-gap:13px}
+#libraryControls>header{row-gap:13px}
 #add,#import{min-height:42px}
 }
 @media(max-width:550px){
 main{padding:16px 12px}
-main>header>.fill{flex-basis:calc(100% - 48px)}
+#libraryControls>header>.fill{flex-basis:calc(100% - 48px)}
 #add,#import{flex:1;white-space:normal;gap:6px}
 #add .long,#import .long{display:inline;margin:0}
 .row{grid-template-columns:20px minmax(0,1fr) 34px 34px;grid-template-rows:auto auto;gap:3px 5px}
@@ -111,16 +111,87 @@ dialog:has(#lookupPanel){width:min(810px,96vw)}
 #lookupPanel .netDiff label:has(:checked){background:#eef6ff}
 @media(max-width:800px){#list .row{grid-template-columns:18px minmax(0,1fr) 39px 30px 73px}}
 @media(max-width:550px){#list .row{grid-template-columns:20px minmax(0,1fr) 32px 70px}#list .row:not(.head) .netPair{grid-row:1/3;grid-column:4}#list .row:not(.head)>button.flat{grid-column:3}#lookupPanel .netDiff label{display:block}#lookupPanel .netDiff span{display:block;margin:5px 0}.netDiff .netHead{display:none}.netDiff span:nth-child(2):before{content:"Current · ";color:var(--muted)}.netDiff span:nth-child(3):before{content:"Retrieved · ";color:var(--blue)}}
+#side .brand{margin:0 0 18px 3px;gap:6px;font-size:28px}
+
+
+#side .compactGroup{margin:0;padding:9px 5px;border-top:1px solid #d6e5f7;flex-wrap:wrap;gap:5px}
+#side .compactGroup:first-of-type{margin-top:12px}
+#side .compactGroup button{font-size:14px;color:#175fc3;background:#fff;border:1px solid #cbdef6;padding:5px 10px}
+#side .compactGroup button:hover{background:#deedff}
+#side .compactGroup small{font-size:13px;letter-spacing:0}
+#side .groupLinks{margin:14px 0 0}
+#side .foot{margin-top:auto;padding-top:10px}
+#groupPanel #groupFilter{margin:16px 0 0;width:100%}
+#groupPanel #groupCreate{flex-wrap:wrap}
+#groupPanel #groupCreate input{min-width:min(145px,100%);margin:0}
+#groupPanel #keywordsList{max-height:37vh;max-height:37dvh;overflow:auto;border-block:1px solid var(--line)}
+.groupEntry{padding:4px;gap:4px;border-bottom:1px solid #edf2fa}
+.groupEntry.isCurrent{background:#edf5ff}
+.groupEntry button[data-open]{text-align:left;justify-content:flex-start;color:#183e73}
+.groupEntry button[data-rename]{font-size:13px;color:#175fc3}
+.groupBatch{background:#eff6ff;padding:12px;border-radius:10px;font-size:14px}
+.groupBatch .line{margin-top:8px;flex-wrap:wrap}
+#groupPanel footer{flex-wrap:wrap;justify-content:space-between}
+#side{padding-inline:12px;z-index:2;width:252px}
+#side .sideScroll{overflow-x:hidden}
+#side .privacy{margin:6px 4px}
+#side .compactGroup{padding-block:6px}
+#side .compactGroup.activeFilter{background:#deedff;color:#114a96}
+#side .groupLinks{margin-block:7px}
+#side .groupLinks .compactGroup:first-child{margin-top:0}
+#side .sideScroll>.nav{margin-block:0;padding-block:6px}
+#side .foot .nav{padding-block:5px;margin:0}
+@media(min-width:801px){main{margin-left:252px}#libraryControls>header,.bar{flex-wrap:wrap}}
+#activeFilters,.filterTools,.operators{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+#activeFilters:not(:empty){margin-bottom:14px}
+#activeFilters button{font-size:14px;padding:6px 10px;max-width:100%;color:#1458ac;background:#eef6ff;min-width:0}
+#activeFilters span{overflow:hidden;white-space:nowrap;text-overflow:ellipsis;max-width:38ch}
+.filterTools{margin:14px 0 8px}
+.filterTools small{min-width:105px;color:#455f7e}
+.operators{gap:0;flex-wrap:nowrap}
+.operators button{padding:8px 12px;font-size:14px;border-radius:8px 0 0 8px}
+.operators button+button{border-radius:0 8px 8px 0;border-left:none}
+.operators button[aria-pressed=true]{color:white;background:#175fc3;border-color:#175fc3}
+.operators button:disabled{opacity:.45}
+#groupPanel .groupEntry span{overflow-wrap:anywhere}
+@media(max-width:800px){
+ #side{display:block;position:static;width:100%;padding:12px;overflow:visible}
+ #side .sideScroll{display:block;overflow:visible}
+ #side .brand{margin:0 0 6px}
+ #side .sideScroll>.cap,#side .privacy{display:none}
+ #side .nav,#side .foot .nav{display:inline-flex;width:auto;max-width:100%;margin:0;padding:6px;font-size:14px}
+ #side .groupLinks{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(192px,100%),1fr));gap:0 10px}
+ #side .foot{padding-top:4px}
+ #side .credit{display:inline-block;vertical-align:middle;margin-left:12px;font-size:11px}
+ #side .restart{vertical-align:middle}
+ main{margin-left:0}
+}
+
+/* Keep the library controls separate from the scrolling results. */
+main{height:100vh;height:100dvh;display:flex;flex-direction:column;padding-bottom:0;overflow:hidden}
+#libraryControls{flex:0 1 auto;min-height:0;overflow:auto;min-width:0}
+#libraryControls .action{position:static}
+#list{flex:1 0 min(35vh,210px);min-height:0;overflow-y:auto;overflow-x:hidden;scroll-padding-top:54px;overflow-anchor:none}
+#list>.row.head{position:sticky;top:0;z-index:2;background:#f4f8fe;box-shadow:0 1px 0 var(--line)}
+#list:focus-visible{outline:2px solid #4386d7;outline-offset:-2px}
+@media(min-width:801px){#list{overscroll-behavior-y:contain}}
+@media(max-height:800px),(max-width:800px){
+ main{padding-top:12px}
+ #libraryControls>header{margin-bottom:10px}
+ #docDetails{margin:0 0 10px;padding-block:6px}
+ #libraryControls .bar,#activeFilters:not(:empty){margin-bottom:10px}
+ #libraryControls .action{padding-block:4px;margin:0 0 4px}
+}
 </style>
-<aside id="side"></aside><main><header><button id="menu" class="flat" aria-label="Open menu" onclick="document.getElementById('side').classList.add('open')"></button><div class="fill"><h1 id="title"></h1><div id="count" class="hint"></div></div><button onclick="edit()" id="add"></button><button class="primary" onclick="importBox()" id="import"></button></header>
+<aside id="side"></aside><main><div id="libraryControls"><header><div class="fill"><h1 id="title"></h1><div id="count" class="hint"></div></div><button onclick="edit()" id="add"></button><button class="primary" onclick="importBox()" id="import"></button></header>
 <section id="docDetails" aria-label="Current library"></section><div class="line bar"><div class="search fill"><span id="glass"></span><input id="query" type="search" aria-label="Search references" placeholder="Search by title, author, DOI or keyword"></div><select aria-label="Filter by type" id="kind"></select><select aria-label="Sort references" id="sort"><option>Recently added</option><option>Newest year</option><option>Oldest year</option><option>Title A–Z</option><option>Author A–Z</option></select></div>
-<div id="actions"></div><div id="list"></div></main><dialog id="box"></dialog><div id="msg" role="status"></div>
+<div id="activeFilters" aria-label="Active filters"></div><div id="actions"></div></div><div id="list" tabindex="0" role="region" aria-label="Citation list"></div></main><dialog id="box"></dialog><div id="msg" role="status"></div>
 <script>
 const $=id=>document.getElementById(id),esc=s=>String(s??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;').replaceAll("'","&#39;")
 const paths={menu:'M3 6h18M3 12h18M3 18h18',books:'M4 4v16M9 4v16M13 5l5 15M15 4l5 15',star:'M12 2l3 6.5 7 1-5 5 1.2 7-6.2-3.4-6.2 3.4 1.2-7-5-5 7-1z',clock:'M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0M12 6v6l4 2',folder:'M2 19V5q0-1 1-1h6l3 3h9q1 0 1 1v11q0 1-1 1H3q-1 0-1-1Z',plus:'M4 12h16M12 4v16',search:'M17 10a7 7 0 1 1-14 0 7 7 0 1 1 14 0M15 15l6 6',up:'M12 16V3M7 8l5-5 5 5M3 15v5h18v-5',down:'M12 3v13M7 11l5 5 5-5M3 16v5h18v-5',lock:'M5 10H19V21H5ZM8 10V7a4 4 0 1 1 8 0v3M12 15v2',close:'M6 6l12 12M18 6L6 18',cite:'M4 6h6v7q0 5-6 6l3-6H4zM14 6h6v7q0 5-6 6l3-6h-3z',copy:'M9 8h12v13H9ZM15 5V3H3v13h3',sample:'M3 4h6q3 0 3 3 0-3 3-3h6v15h-6q-3 0-3 2 0-2-3-2H3zM12 7v14'}
 const icon=k=>'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="'+paths[k]+'"/></svg>',btn=(i,t,fn,c='')=>'<button type="button" class="flat '+c+'" title="'+t+'" aria-label="'+t+'" onclick="'+fn+'">'+icon(i)+'</button>'
 const types={article:'Journal article',book:'Book',incollection:'Book chapter',inproceedings:'Published conference paper',presentation:'Conference presentation or poster',webpage:'Webpage',software:'Software or app',phdthesis:'Doctoral dissertation',thesis:'Master’s thesis',techreport:'Report',misc:'Other'}
-$('menu').innerHTML=icon('menu');$('glass').innerHTML=icon('search');$('import').innerHTML=icon('up')+'Import<span class="long">references</span>';$('add').innerHTML=icon('plus')+'Manual<span class="long">entry</span>'
+$('glass').innerHTML=icon('search');$('import').innerHTML=icon('up')+'Import<span class="long">references</span>';$('add').innerHTML=icon('plus')+'Manual<span class="long">entry</span>'
 let timer,db={refs:[],folders:[]},view=-1,shown=[],sel=new Set(),seq=0
 function toast(s){clearTimeout(timer);$('msg').textContent=s;timer=setTimeout(()=>$('msg').textContent='',3600)}
 try{let data=localStorage.getItem('folio.library.2');if(data)db=JSON.parse(data)}catch{toast("Could not load browser data. Open a saved library.")}
@@ -161,23 +232,93 @@ function chips(r){return tagNames(r).map(t=>'<span class="chip">'+esc(t)+'</span
 function heading(tag){return tag?'keyword':'collection'}
 function items(tag){return tag?db.tags:db.folders}
 function codeFor(tag,i){return tag?-4-i:i}
-function selectKeywords(tag=true){
-const noun=heading(tag),entries=items(tag).map((name,i)=>'<label class="line"><input type="checkbox" value="'+i+'"><span style="overflow-wrap:anywhere;min-width:0">'+esc(name)+'</span></label>').join('')
-modal('Select '+noun+'s','<p class="hint">Removing '+noun+'s keeps all references in your library.</p><label class="line"><input type="checkbox" id="allKeys">Select all</label><div id="keywordsList" class="options" style="max-height:43dvh">'+entries+'</div><footer><button type="button" onclick="box.close()">Cancel</button><button class="danger" disabled id="deleteKeys">Delete selected</button></footer>')
-const all=$('allKeys'),remove=$('deleteKeys'),list=$('keywordsList'),checks=Array.from(list.querySelectorAll('input'))
-const picked=()=>new Set(checks.filter(c=>c.checked).map(c=>Number(c.value)))
-function update(){
-let n=picked().size
-all.checked=n===checks.length
-all.indeterminate=n>0&&!all.checked
-remove.disabled=!n
-remove.textContent=n?'Delete selected ('+n+')':'Delete selected'
+function selectKeywords(tag=true,batch=false){
+ const noun=heading(tag),plural=noun+'s',key=tag?'tags':'folders',rows=chosen()
+ const picked=new Set(batch?[]:filters.get(key)?.values||[])
+ let editing=null
+ modal(tag?'Keywords':'Collections',
+ '<div id="groupPanel"><form id="groupCreate" class="line"><input class="fill" aria-label="New '+noun+'" placeholder="New '+noun+'" maxlength="100" required><button class="primary">Create</button></form>'+
+ '<input type="search" id="groupFilter" placeholder="Search '+plural+'" aria-label="Search '+plural+'">'+
+ '<div class="line"><label class="line fill"><input id="allKeys" type="checkbox">Select all shown</label><small id="groupCount" role="status"></small></div>'+
+ '<div id="keywordsList"></div>'+filterTools(key)+'<p class="hint">Click a name to filter immediately, or check names and click Select. Deleting '+plural+' keeps the references in your library.</p>'+
+ (rows.length?'<div class="groupBatch"><strong>'+rows.length+' selected reference'+(rows.length===1?'':'s')+'</strong><div class="line"><button id="assignGroup" class="primary">'+(tag?'Apply keywords':'Add to collections')+'</button><button id="detachGroup">Remove from checked '+plural+'</button></div></div>':'')+
+ '<footer><button id="deleteKeys" class="danger">Delete selected</button><button onclick="box.close()">Done</button></footer></div>')
+ const all=$('allKeys'),list=$('keywordsList'),filter=$('groupFilter'),create=$('groupCreate'),field=create.querySelector('input'),del=$('deleteKeys')
+ const sync=bindFilter(key,picked)
+ let visible=[]
+ function update(){
+  sync()
+  const count=visible.filter(i=>picked.has(i)).length
+  all.disabled=!visible.length
+  all.checked=!!count&&count===visible.length
+  all.indeterminate=count>0&&count<visible.length
+  $('groupCount').textContent=picked.size+' selected'
+  del.disabled=!picked.size
+  if(rows.length)$('assignGroup').disabled=$('detachGroup').disabled=!picked.size
+ }
+ function draw(){
+  const names=items(tag),q=filter.value.trim().toLowerCase(),counts=names.map(()=>0)
+  for(const r of db.refs)for(const i of r[key])counts[i]++
+  visible=names.map((_,i)=>i).filter(i=>names[i].toLowerCase().includes(q))
+  list.innerHTML=visible.map(i=>{
+   const name=esc(names[i])
+   return '<div class="line groupEntry'+(filters.get(key)?.set.has(i)?' isCurrent':'')+'"><input type="checkbox" value="'+i+'" aria-label="Select '+name+'" '+(picked.has(i)?'checked':'')+'>'+
+    '<button class="flat fill" data-open="'+i+'">'+icon(tag?'tag':'folder')+'<span class="fill">'+name+'</span><small>'+counts[i]+'</small></button>'+
+    '<button class="flat" data-rename="'+i+'" aria-label="Rename '+name+'">Rename</button></div>'
+  }).join('')||'<p class="hint">'+(names.length?'No matches.':'No '+plural+' yet. Create one above.')+'</p>'
+  update()
+ }
+ function resetForm(){
+  editing=null;field.value='';field.placeholder='New '+noun;field.setAttribute('aria-label',field.placeholder)
+  create.querySelector('button').textContent='Create'
+  create.querySelector('[type=button]')?.remove()
+ }
+ list.onchange=e=>{
+  const c=e.target,i=Number(c.value)
+  if(c.checked)picked.add(i);else picked.delete(i)
+  update()
+ }
+ list.onclick=e=>{
+  const b=e.target.closest('button')
+  if(!b)return
+  if(b.dataset.open!==undefined){box.close();applyFilter(key,[Number(b.dataset.open)]);return}
+  resetForm();editing=Number(b.dataset.rename)
+  field.value=items(tag)[editing];field.setAttribute('aria-label','Rename '+noun)
+  create.querySelector('button').textContent='Rename'
+  const cancel=document.createElement('button');cancel.type='button';cancel.textContent='Cancel';cancel.onclick=resetForm
+  create.append(cancel);field.select();field.focus()
+ }
+ filter.oninput=()=>{list.scrollTop=0;draw()}
+ all.onchange=()=>{for(const i of visible)if(all.checked)picked.add(i);else picked.delete(i);draw()}
+ create.onsubmit=e=>{
+  e.preventDefault()
+  const names=items(tag),name=field.value.trim()
+  if(!name)return field.focus()
+  if(names.some((v,i)=>i!==editing&&v.toLowerCase()===name.toLowerCase()))return alert('That '+noun+' already exists.')
+  const adding=editing===null
+  if(!confirm(adding?'Create '+noun+' “'+name+'”?':'Rename “'+names[editing]+'” to “'+name+'”?'))return
+  if(adding){names.push(name);if(rows.length)picked.add(names.length-1)}else names[editing]=name
+  resetForm();filter.value='';save();draw()
+  if(adding)list.scrollTop=list.scrollHeight
+ }
+ del.onclick=()=>{
+  if(!dropGroups(tag,picked))return
+  picked.clear();resetForm();draw()
+ }
+ function assign(remove){
+  if(!picked.size)return
+  const names=[...picked].map(i=>items(tag)[i]).join(', ')
+  if(!confirm((remove?'Remove “'+names+'” from ':'Apply “'+names+'” to ')+rows.length+' selected reference'+(rows.length===1?'':'s')+'?'))return
+  for(const r of rows)r[key]=remove?r[key].filter(i=>!picked.has(i)):[...new Set([...r[key],...picked])]
+  if(batch)sel.clear()
+  box.close();save();toast('References updated')
+ }
+ if(rows.length){
+  $('assignGroup').onclick=()=>assign(false)
+  $('detachGroup').onclick=()=>assign(true)
+ }
+ draw()
 }
-all.onchange=()=>{for(let c of checks)c.checked=all.checked;update()}
-list.onchange=update
-remove.onclick=()=>{if(dropGroups(tag,picked()))box.close()}
-}
-function dropKeywords(indices){return dropGroups(true,indices)}
 function dropGroups(tag,indices){
 const key=tag?'tags':'folders',noun=heading(tag)
 const names=db[key].filter((_,i)=>indices.has(i)),n=names.length
@@ -188,32 +329,11 @@ const next=[],map=new Map()
 db[key].forEach((name,i)=>{if(!indices.has(i)){map.set(i,next.length);next.push(name)}})
 for(let r of db.refs)r[key]=r[key].filter(i=>map.has(i)).map(i=>map.get(i))
 db[key]=next
+const f=filters.get(key)
+if(f)rememberFilter(key,f.values.filter(i=>map.has(i)).map(i=>map.get(i)),f.mode)
 if(tag?view<=-4:view>=0){const old=tag?-4-view:view;view=map.has(old)?codeFor(tag,map.get(old)):-1}
 save();toast(n+' '+noun+(n===1?'':'s')+' deleted')
 return true
-}
-function removeGroup(tag,i){return dropGroups(tag,new Set([i]))}
-function manage(tag,batch=false){
-let noun=heading(tag),a=items(tag),key=tag?'tags':'folders',rows=chosen()
-let title=batch?(tag?'Label references':'Add to collection'):(tag?'New keyword':'New collection')
-let content=batch&&a.length?'<div class="options">'+a.map((n,i)=>'<label><input type="checkbox" name="pick" value="'+i+'"> '+esc(n)+'</label>').join('')+'</div>':''
-modal(title,'<form id="groupForm">'+(batch?'<p class="hint">'+rows.length+' selected. Choose existing '+noun+'s or create a new one.</p>':'')+content+'<label>New '+noun+'<input id="newName" maxlength="100" '+(content?'':'required')+' placeholder="'+(tag?'e.g. Dual task':'e.g. Literature review')+'"></label><footer><button type="button" onclick="box.close()">Cancel</button><button class="primary">'+(batch?'Apply':'Create')+'</button></footer></form>')
-$('groupForm').onsubmit=e=>{
-e.preventDefault()
-let name=$('newName').value.trim(),indices=new FormData(e.target).getAll('pick').map(Number),newItem=false
-if(name){
-let i=a.findIndex(n=>n.toLowerCase()===name.toLowerCase())
-if(i<0){newItem=true;i=a.length}else if(!batch)return alert('That '+noun+' already exists.')
-if(!indices.includes(i))indices.push(i)
-}
-if(!indices.length)return alert('Select or enter a '+noun+'.')
-let list=indices.map(i=>a[i]??name).join(', ')
-if(!confirm(batch?'Add “'+list+'” to '+rows.length+' selected reference'+(rows.length===1?'':'s')+'?':'Create '+noun+' “'+name+'”?'))return
-if(newItem)a.push(name)
-for(let r of batch?rows:[])r[key]=[...new Set([...r[key],...indices])]
-box.close();if(!batch)go(codeFor(tag,indices[0]));else sel.clear()
-save();toast(batch?'References updated':title+' created')
-}
 }
 function deleteSelected(){
 let n=sel.size
@@ -455,7 +575,9 @@ if(!['OhCite!','Folio'].includes(data?.format)||data.version!==1||!Array.isArray
 for(let r of data.refs){
 if(!r||typeof r.title!=='string'||!r.title.trim()||typeof r.type!=='string'||!/^\w+$/.test(r.type)||typeof r.key!=='string'||!Array.isArray(r.folders)||r.folders.some(n=>!Number.isInteger(n)||n<0||n>=data.folders.length)||!Number.isFinite(r.added)||Object.keys(fields).some(k=>k in r&&typeof r[k]!=='string')||typeof r.author!=='string'||typeof r.year!=='string'||(r.extra&&Object.values(r.extra).some(v=>typeof v!=='string')))throw Error('Invalid reference in this file. Your current library is unchanged.')
 }
-return migrate({refs:data.refs,folders:data.folders,tags:data.tags})
+let next=migrate({refs:data.refs,folders:data.folders,tags:data.tags})
+if(Array.isArray(data.authorMatches))next.authorMatches=data.authorMatches.filter(v=>Array.isArray(v)&&v.length===2&&v.every(n=>typeof n==='string'))
+return next
 }
 async function openLibrary(){
 if(busy||restoring)return
@@ -522,32 +644,127 @@ await rememberRoute();render();toast('Saved '+filename)
 finally{busy=false}
 }
 function save(){rememberDocument();try{localStorage.setItem('folio.library.2',JSON.stringify(db))}catch{alert('Browser storage unavailable or full. Save a library backup before closing this page.')}render()}
-function go(v=-1){view=v;sel.clear();$('query').value='';$('kind').value='';$('side').classList.remove('open');render()}
-document.querySelector('main').addEventListener('click',e=>{if(!e.target.closest('#menu'))$('side').classList.remove('open')})
+function go(v=-1){$('list').scrollTop=0;filters.clear();if(v>=0||v<=-4)rememberFilter(v>=0?'folders':'tags',[v>=0?v:-v-4],'OR');view=v;sel.clear();$('query').value='';$('kind').value='';render()}
 function group(v,r){return v===-1||v===-2&&r.fav||v===-3&&Date.now()-r.added<604800000||(v<=-4?r.tags.includes(-v-4):r.folders.includes(v))}
+const filters=new Map()
+const filterTitles={folders:'Collections',tags:'Keywords',author:'Authors',year:'Years',journal:'Journals'}
+const metaCache=new WeakMap()
+function refMeta(r){
+ const signature=JSON.stringify([r.author,r.year,r.date,r.journal])
+ let old=metaCache.get(r)
+ if(old?.signature===signature)return old
+ const year=String(r.year||r.date||'').match(/\b\d{4}\b/)?.[0]||'Undated'
+ const author=[...new Set(people(r.author).map(p=>p.full).filter(Boolean))]
+ const journal=r.journal?[cleanJournalTitle(r.journal)].filter(Boolean):[]
+ const entry={signature,author,year:[year],journal}
+ metaCache.set(r,entry)
+ return entry
+}
+function fitsFilters(r){
+ for(const [key,f] of filters){
+  const values=key==='folders'||key==='tags'?r[key]:refMeta(r)[key]
+  if(f.mode==='AND'? !f.values.every(v=>values.includes(v)): !values.some(v=>f.set.has(v)))return false
+ }
+ return true
+}
+function rememberFilter(key,values,mode){
+ if(!values.length)filters.delete(key)
+ else filters.set(key,{values,mode,set:new Set(values)})
+}
+function applyFilter(key,values,mode='OR'){
+ $('list').scrollTop=0
+ rememberFilter(key,values,mode)
+ if(view>=0||view<=-4)view=-1
+ if(view===-1&&filters.size===1){
+  const [k,f]=[...filters][0]
+  if((k==='folders'||k==='tags')&&f.values.length===1)view=codeFor(k==='tags',f.values[0])
+ }
+ sel.clear();render()
+}
+function filterBar(){
+ $('activeFilters').innerHTML=[...filters].map(([k,f])=>{
+  const names=f.values.map(v=>k==='folders'||k==='tags'?db[k][v]:v)
+  const text=filterTitles[k]+' · '+names.join(' '+f.mode+' ')
+  return '<button title="'+esc(text)+'" aria-label="Remove filter '+esc(text)+'" onclick="applyFilter(\''+k+'\',[])"><span>'+esc(text)+'</span> ×</button>'
+ }).join('')+(filters.size?'<button class="flat" onclick="go()">Clear all</button>':'')
+}
+function filterTools(key){
+ const logical=['tags','folders','author'].includes(key)
+ return '<div class="filterTools">'+(logical?'<div role="group" aria-label="Match selected values" class="operators"><button type="button" id="opAND" title="Require all selected values">AND</button><button type="button" id="opOR" title="Require any selected value">OR</button></div>':'')+
+ '<small class="fill" id="matchNote"></small><button type="button" id="useFilter" class="primary">Select</button></div>'
+}
+function bindFilter(key,picked){
+ const logical=['tags','folders','author'].includes(key)
+ let mode=logical?filters.get(key)?.mode||'OR':'OR'
+ function sync(){
+  const multi=picked.size>1
+  if(logical)for(const op of ['AND','OR']){
+   const b=$('op'+op)
+   b.disabled=!multi;b.setAttribute('aria-pressed',String(mode===op&&multi))
+   b.onclick=()=>{mode=op;sync()}
+  }
+  $('matchNote').textContent=multi?(mode==='AND'?'Match all selected':'Match any selected'):logical?'Check two or more to use AND or OR.':'Check one or more.'
+  $('useFilter').disabled=!picked.size
+ }
+ $('useFilter').onclick=()=>{box.close();applyFilter(key,[...picked],mode)}
+ return sync
+}
+function browseMeta(key){
+ const counts=new Map(),title=filterTitles[key]
+ for(const r of db.refs)for(const v of refMeta(r)[key])counts.set(v,(counts.get(v)||0)+1)
+ const values=[...counts.keys()].sort((a,b)=>key==='year'?a==='Undated'?1:b==='Undated'?-1:Number(b)-Number(a):a.localeCompare(b,undefined,{sensitivity:'base',numeric:true}))
+ const picked=new Set((filters.get(key)?.values||[]).filter(v=>counts.has(v)))
+ modal(title,'<div id="groupPanel"><input id="groupFilter" type="search" aria-label="Search '+title+'" placeholder="Search '+title.toLowerCase()+'"><div class="line"><label class="line fill"><input id="allKeys" type="checkbox">Select all shown</label><small id="groupCount"></small></div><div id="keywordsList"></div>'+filterTools(key)+'<p class="hint">Click a name or year to filter immediately, or check several and click Select. Counts cover the entire library.</p></div>')
+ const sync=bindFilter(key,picked),all=$('allKeys'),list=$('keywordsList'),search=$('groupFilter')
+ let visible=[]
+ function update(){
+  let n=visible.filter(i=>picked.has(values[i])).length
+  all.disabled=!visible.length;all.checked=n>0&&n===visible.length;all.indeterminate=n>0&&!all.checked
+  $('groupCount').textContent=picked.size+' selected';sync()
+ }
+ function draw(){
+  const q=search.value.trim().toLowerCase()
+  visible=values.map((_,i)=>i).filter(i=>values[i].toLowerCase().includes(q))
+  list.innerHTML=visible.map(i=>{
+   const v=values[i]
+   return '<div class="line groupEntry"><input type="checkbox" aria-label="Select '+esc(v)+'" value="'+i+'" '+(picked.has(v)?'checked':'')+'><button class="flat fill" data-open="'+i+'"><span class="fill">'+esc(v)+'</span><small>'+counts.get(v)+'</small></button></div>'
+  }).join('')||'<p class="hint">No matching '+title.toLowerCase()+'.</p>'
+  update()
+ }
+ list.onchange=e=>{const c=e.target,v=values[Number(c.value)];if(c.checked)picked.add(v);else picked.delete(v);update()}
+ list.onclick=e=>{const b=e.target.closest('button');if(b){box.close();applyFilter(key,[values[Number(b.dataset.open)]])}}
+ all.onchange=()=>{for(const i of visible)if(all.checked)picked.add(values[i]);else picked.delete(values[i]);draw()}
+ search.oninput=()=>{list.scrollTop=0;draw()}
+ draw();search.focus()
+}
 function render(){
 documentDetails()
 let folders=lib().folders,labels={'-1':'All references','-2':'Favorites','-3':'Last 7 days'},colors=['#277bd2','#9074c6','#d69142','#5689ba']
-function nav(v,k,n){return '<button class="nav '+(view===v?'active':'')+'" onclick="go('+v+')"><b style="color:'+(v>=0?colors[v%4]:'inherit')+'">'+icon(k)+'</b><span class="fill">'+esc(n)+'</span><small>'+refs().filter(r=>group(v,r)).length+'</small></button>'}
-function section(tag){
-let key=heading(tag),arr=items(tag)
-return '<div class="line groups cap" style="gap:3px;padding-left:6px;padding-right:0;letter-spacing:1px"><span class="fill">'+(tag?'Keywords':'Collections')+'</span>'+'<button class="flat" style="padding:3px;font-size:13px;color:var(--blue)" onclick="selectKeywords('+tag+')" '+(arr.length?'':'disabled')+'>Select</button>'+btn('plus','New '+key,'manage('+tag+')')+'</div>'+arr.map((n,i)=>'<div class="line groupRow">'+nav(codeFor(tag,i),tag?'tag':'folder',n)+btn('bin','Remove '+key,'removeGroup('+tag+','+i+')','trash')+'</div>').join('')
+function nav(v,k,n){return '<button class="nav '+(view===v&&(!filters.size||v!==-1)?'active':'')+'" onclick="go('+v+')"><b style="color:'+(v>=0?colors[v%4]:'inherit')+'">'+icon(k)+'</b><span class="fill">'+esc(n)+'</span><small>'+refs().filter(r=>group(v,r)).length+'</small></button>'}
+function section(key){
+ const title=filterTitles[key],isGroup=key==='tags'||key==='folders'
+ const action=isGroup?'selectKeywords('+(key==='tags')+')':"browseMeta('"+key+"')"
+ return '<div class="line compactGroup cap'+(filters.has(key)?' activeFilter':'')+'"><span class="fill">'+title+'</span><small>'+(isGroup?db[key].length:'')+'</small><button aria-label="Select '+title+'" onclick="'+action+'">Select</button></div>'
 }
-
-$('side').innerHTML='<div class="sideScroll"><div class="brand"><svg viewBox="0 0 36 36"><path fill="#91ccff" d="M1 7l15 5v22L1 28z"/><path fill="#4297ee" d="M7 2l13 7v22L7 24z"/><path fill="#175fc3" d="M18 11L34 3v23l-16 8z"/><path stroke="white" stroke-width="2" d="M18 11v23"/></svg>OhCite!<button class="flat" id="hideSide" aria-label="Close sidebar" onclick="document.getElementById(&quot;side&quot;).classList.remove(&quot;open&quot;)">'+icon('close')+'</button></div><div class="cap"  style="margin-bottom:10px">My library</div>'+nav(-1,'books',labels[-1])+nav(-2,'star',labels[-2])+nav(-3,'clock',labels[-3])+'<button class="nav" onclick="checkDuplicates()">'+icon('copy')+'Check duplicates</button><button class="nav" onclick="onlineStart(refs())">'+icon('verify')+'Verify entire library</button>'+section(false)+section(true)+'<div class="fill"></div><div class="foot">'+libraryButtons()+'<div class="privacy line">'+icon('lock')+'Private · This browser</div></div></div><button class="nav restart" onclick="restartLibrary()">'+icon('restart')+'Restart</button><div class="credit">© 2026 Shahryar Zainaee, Ph.D.<br>All rights reserved. &nbsp; v.02.00</div>'
-$('title').textContent=labels[view]||(view<=-4?db.tags[-view-4]:folders[view])
+const scrollPosition=document.querySelector('.sideScroll')?.scrollTop||0
+$('side').innerHTML='<div class="sideScroll"><div class="brand"><svg viewBox="0 0 36 36"><path fill="#91ccff" d="M1 7l15 5v22L1 28z"/><path fill="#4297ee" d="M7 2l13 7v22L7 24z"/><path fill="#175fc3" d="M18 11L34 3v23l-16 8z"/><path stroke="white" stroke-width="2" d="M18 11v23"/></svg>OhCite!</div><div class="cap"  style="margin-bottom:10px">My library</div>'+nav(-1,'books',labels[-1])+nav(-2,'star',labels[-2])+nav(-3,'clock',labels[-3])+'<button class="nav" onclick="checkDuplicates()">'+icon('copy')+'Check duplicates</button><button class="nav" onclick="onlineStart(refs())">'+icon('verify')+'Verify entire library</button>'+'<div class="groupLinks">'+Object.keys(filterTitles).map(section).join('')+'</div><div class="foot">'+libraryButtons()+'<div class="privacy line">'+icon('lock')+'Private · This browser</div></div></div><button class="nav restart" onclick="restartLibrary()">'+icon('restart')+'Restart</button><div class="credit">© 2026 Shahryar Zainaee, Ph.D.<br>All rights reserved. &nbsp; v.02.05</div>'
+document.querySelector('.sideScroll').scrollTop=scrollPosition
+filterBar()
+$('title').textContent=filters.size&&view===-1?'Filtered references':labels[view]||(view<=-4?db.tags[-view-4]:folders[view])
 let kind=$('kind'),old=kind.value;kind.innerHTML='<option value="">All types</option>'+[...new Set(refs().map(r=>r.type))].map(k=>'<option value="'+esc(k)+'">'+esc(types[k]||k)+'</option>').join('');kind.value=old||'';if(kind.selectedIndex<0)kind.selectedIndex=0
 let q=$('query').value.trim().toLowerCase()
-shown=refs().filter(r=>group(view,r)&&(!kind.value||kind.value===r.type)&&[...Object.values(r),...tagNames(r)].join(' ').toLowerCase().includes(q))
+shown=refs().filter(r=>group(view,r)&&fitsFilters(r)&&(!kind.value||kind.value===r.type)&&[...Object.values(r),...tagNames(r)].join(' ').toLowerCase().includes(q))
 let sorter=[null,(a,b)=>b.year.localeCompare(a.year),(a,b)=>a.year.localeCompare(b.year),(a,b)=>a.title.localeCompare(b.title),(a,b)=>a.author.localeCompare(b.author)][$('sort').selectedIndex];if(sorter)shown.sort(sorter)
 for(let r of sel)if(!shown.includes(r))sel.delete(r)
 $('count').innerHTML=shown.length+' reference'+(shown.length===1?'':'s')
-$('actions').innerHTML=sel.size?'<div class="line action"><small class="fill">'+sel.size+' selected</small><button onclick="startCite(chosen())">Cite</button><button onclick="onlineStart(chosen())">Verify via DOI</button><button onclick="manage(false,true)">Add to collection</button><button onclick="manage(true,true)">Label</button><button onclick="exportSelection()">Export</button><button class="danger" onclick="deleteSelected()">Delete</button>'+btn('close','Clear selection','sel.clear();render()')+'</div>':''
+$('actions').innerHTML=sel.size?'<div class="line action"><small class="fill">'+sel.size+' selected</small><button onclick="startCite(chosen())">Cite</button><button onclick="onlineStart(chosen())">Verify via DOI</button><button onclick="selectKeywords(false,true)">Add to collection</button><button onclick="selectKeywords(true,true)">Label</button><button onclick="exportSelection()">Export</button><button class="danger" onclick="deleteSelected()">Delete</button>'+btn('close','Clear selection','sel.clear();render()')+'</div>':''
+const previousScroll=$('list').scrollTop
 $('list').innerHTML=shown.length?'<div class="row head"><input aria-label="Select all" type=checkbox '+(shown.every(r=>sel.has(r))?'checked':'')+' onchange="shown.forEach(r=>this.checked?sel.add(r):sel.delete(r));render()"><span>Reference</span><span>Year</span><span></span><span class="netPair">Verify / Cite</span></div>'+shown.map((r,i)=>'<div class="row '+(sel.has(r)?'selected':'')+'"><input aria-label="Select reference" type=checkbox '+(sel.has(r)?'checked':'')+' onchange="this.checked?sel.add(shown['+i+']):sel.delete(shown['+i+']);render()"><button class="paper" onclick="edit(shown['+i+'])">'+esc(r.title)+'<span class="by">'+esc([names(r).join(', '),r.journal||r.booktitle||r.publisher].filter(Boolean).join('  ·  ')||types[r.type]||r.type)+'</span>'+chips(r)+'</button><span class="year">'+esc(r.year||'—')+'</span>'+btn('star',r.fav?'Remove favorite':'Favorite','star('+i+')',r.fav?'gold':'')+'<div class="netPair">'+btn('verify','Verify via DOI','onlineStart([shown['+i+']])')+btn('cite','Copy citation','cite([shown['+i+']])')+'</div></div>').join(''):'<div class="empty">'+icon('books')+'<h2>'+(refs().length?'No matching references':'Start your library')+'</h2>'+(refs().length?'Try a different search or collection.':'Paste citation data or choose a reference file.')+'<button onclick="importBox()">Import references</button></div>'
+$('list').scrollTop=previousScroll
 }
 function chosen(){return [...sel]}
 function star(i){if(!confirm(shown[i].fav?'Remove this reference from Favorites?':'Add this reference to Favorites?'))return;shown[i].fav=!shown[i].fav;save()}
-for(let k of ['query','kind','sort'])$(k).oninput=()=>{sel.clear();render()}
+for(let k of ['query','kind','sort'])$(k).oninput=()=>{$('list').scrollTop=0;sel.clear();render()}
 function modal(t,body,showClose=true){
 if(typeof box.showModal!=='function'){
 box.showModal=()=>{box.classList.add('fallback');box.setAttribute('open','');box.open=true}
@@ -1401,26 +1618,62 @@ function reference(x){
  if(!id&&['thesis','phdthesis'].includes(type)&&String(r.status).toLowerCase()==='unpublished')link=''
  return [first,source?stop(source):'',link&&/^https?:\/\//i.test(link)?'<a href="'+esc(link)+'">'+esc(link)+'</a>':''].filter(Boolean).join(' ')
 }
-function formatAPA(rows){
+function leadPerson(r){
+ return people(r.author)[0]||(r.type==='book'?people(r.editor??r.extra?.editor)[0]:null)
+}
+function authorChoices(rows){
+ const wanted=new Set(rows.map(leadPerson).filter(p=>p&&!p.group&&p.init).map(p=>p.last.toLowerCase()))
+ const families=new Map()
+ for(const r of new Set([...rows,...db.refs])){
+  const p=leadPerson(r)
+  if(!p||p.group||!p.init)continue
+  const key=p.last.toLowerCase()
+  if(!wanted.has(key))continue
+  if(!families.has(key))families.set(key,new Map())
+  families.get(key).set(p.ref,p)
+ }
+ const saved=new Map(db.authorMatches||[]),ids=new Map(),distinct=new Set(),choices=[]
+ for(const family of families.values()){
+  const names=[...family.keys()].sort((a,b)=>a.localeCompare(b,'en'))
+  if(names.length<2)continue
+  let decided=false
+  names.forEach((name,i)=>{
+   const prior=names.slice(0,i),value=saved.get(name)
+   const linked=prior.includes(value)
+   ids.set(name,linked?ids.get(value):name)
+   if(i){
+    if(linked||value===name)decided=true
+    choices.push({name,prior,value:linked||value===name?value:''})
+   }
+  })
+  if(decided&&new Set(names.map(n=>ids.get(n))).size>1)distinct.add(family.get(names[0]).last.toLowerCase())
+ }
+ return {ids,distinct,choices}
+}
+function formatAPA(rows,match=authorChoices(rows)){
 const cmp=(a,b)=>a.localeCompare(b,'en',{sensitivity:'base',numeric:true})
 const strip=s=>s.replace(/^(the|an|a)\s+/i,'')
 let data=rows.map(r=>{
 let authors=people(r.author),editors=people(r.editor??r.extra?.editor),edited=!authors.length&&r.type==='book'&&editors.length>0
 if(edited)authors=editors
-let year=(String(r.year||r.date||'').match(/\b\d{4}\b/)||[])[0]||'n.d.',key=authors.map(n=>n.ref).join('|')||strip(r.title)
+let year=(String(r.year||r.date||'').match(/\b\d{4}\b/)||[])[0]||'n.d.',key=authors.map((n,i)=>i?n.ref:(match.ids.get(n.ref)||n.ref)).join('|')||strip(r.title)
 return {r,authors,editors,edited,year,key,sortYear:year==='n.d.'?'':year,show:1}
 }).sort((a,b)=>cmp(a.key,b.key)||cmp(a.sortYear,b.sortYear)||cmp(dateOrder(a.r),dateOrder(b.r))||cmp(strip(a.r.title),strip(b.r.title)))
 let groups=new Map(),initials=new Map(),ambig=new Map()
 function add(map,key,item){if(!map.has(key))map.set(key,[]);map.get(key).push(item)}
 for(let x of data){
 add(groups,JSON.stringify([x.key,x.year]),x)
-let first=x.authors[0];if(first)add(initials,first.last,first.init)
+let first=x.authors[0]
+if(first){
+ x.identity=match.ids.get(first.ref)||first.ref
+ add(initials,first.last.toLowerCase(),x.identity)
+}
 if(x.authors.length>=3)add(ambig,JSON.stringify([first.last.toLowerCase(),x.year]),x)
 }
 function letter(i){return (i>=26?letter(Math.floor(i/26)-1):'')+String.fromCharCode(97+i%26)}
 for(let a of groups.values())if(a.length>1)a.forEach((x,i)=>x.year+=(x.year==='n.d.'?'-':'')+letter(i))
 for(let a of ambig.values())for(let x of a)for(let y of a){
-if(x.key===y.key||x.year!==y.year)continue
+if(x.identity!==y.identity||x.key===y.key||x.year!==y.year)continue
 let k=0;while(k<x.authors.length&&k<y.authors.length&&x.authors[k].last===y.authors[k].last)k++
 x.show=Math.max(x.show,k+1)
 }
@@ -1430,7 +1683,9 @@ if(!a.length){
 let t=titleCase(referenceTitle(x.r).replace(/[.]+$/,''))
 return ['article','incollection','inproceedings'].includes(sourceType(x.r))?'“'+esc(t)+'”':ital(t)
 }
-if(new Set(initials.get(a[0])).size>1&&x.authors[0].init)a[0]=x.authors[0].init+' '+a[0]
+const family=a[0].toLowerCase()
+if((new Set(initials.get(family)).size>1||match.distinct.has(family))&&x.authors[0].init)
+ a[0]=(x.identity===x.authors[0].ref?x.authors[0].init:people(x.identity)[0].init)+' '+a[0]
 if(a.length>=3&&a.length-x.show>=2)return esc(a.slice(0,x.show).join(', ')+(x.show>1?',':'')+' et al.')
 return esc(listNames(a,narrative?'and':'&',false))
 }
@@ -1448,9 +1703,14 @@ return [par,nar,refs.map(s=>'<p style="margin:0 0 0 0.5in;text-indent:-0.5in;lin
 }
 function citation(r,m){let text=formatAPA([r])[m].text;return m?text:text.slice(1,-1)}
 function cite(rows){
-let formats=formatAPA(rows)
+let match=authorChoices(rows),formats=formatAPA(rows,match)
+const options=match.choices.map(({name,prior,value},i)=>{
+ const possible=prior.concat(name)
+ return '<label style="display:block;margin:8px 0">'+esc(name)+'<select id="identity'+i+'" style="width:100%;margin-top:4px"><option value="">Keep separate for now</option>'+possible.map((n,j)=>'<option value="'+j+'" '+(value===n?'selected':'')+'>'+esc(n===name?'Different author':'Same author as '+n)+'</option>').join('')+'</select></label>'
+}).join('')
+const panel=options?'<details style="padding:10px 14px;background:#eff6ff;border-radius:12px;margin:14px 0;overflow-wrap:anywhere" '+(match.choices.some(c=>!c.value)?'open':'')+'><summary style="cursor:pointer;color:#164c94;font-weight:600">Author names with different initials</summary><p class="hint">Choose how to cite these names across this library. Published names stay unchanged. Save your library to include choices in the backup.</p><div style="max-height:25vh;overflow:auto">'+options+'</div></details>':''
 const labels=['Parenthetical','Narrative','Reference List']
-modal('Copy citation','<div class="citationActions" role="group" aria-label="APA 7 copy formats">'+labels.map((name,i)=>'<button type="button" class="primary citationCopy" id="copyAPA'+i+'">'+icon('copy')+'<span>Copy '+name+'</span></button>').join('')+'</div><div class="citationPreviewLabel" id="previewLabel">Parenthetical preview</div><div id="result" class="apaPreview" tabindex="0" aria-labelledby="previewLabel"></div><p id="apaNote"></p><footer><span id="copyState" role="status" class="hint fill" aria-live="polite"></span><button type="button" id="rtf">Save formatted RTF</button></footer>')
+modal('Copy citation',panel+'<div class="citationActions" role="group" aria-label="APA 7 copy formats">'+labels.map((name,i)=>'<button type="button" class="primary citationCopy" id="copyAPA'+i+'">'+icon('copy')+'<span>Copy '+name+'</span></button>').join('')+'</div><div class="citationPreviewLabel" id="previewLabel">Parenthetical preview</div><div id="result" class="apaPreview" tabindex="0" aria-labelledby="previewLabel"></div><p id="apaNote"></p><footer><span id="copyState" role="status" class="hint fill" aria-live="polite"></span><button type="button" id="rtf">Save formatted RTF</button></footer>')
 box.oncancel=e=>e.preventDefault()
 let state=$('copyState'),res=$('result'),previewLabel=$('previewLabel'),note=$('apaNote'),rtfButton=$('rtf'),current,latestAttempt=0
 const buttons=labels.map((_,i)=>$('copyAPA'+i)),timers=Array(3),attempts=Array(3).fill(0)
@@ -1471,6 +1731,27 @@ if(rows.length>1)notes.push('Citation order and year suffixes use this selection
 note.textContent=notes.join(' ')
 }
 showPreview(0)
+match.choices.forEach(({name,prior},i)=>{
+ const select=$('identity'+i)
+ select.onchange=()=>{
+  const value=select.value===''?'':prior.concat(name)[Number(select.value)]
+  const saved=new Map(db.authorMatches||[])
+  if(!confirm('Apply this author choice throughout the current library? Published author names will stay unchanged.')){
+   select.value=match.choices[i].value?String(prior.concat(name).indexOf(match.choices[i].value)):''
+   return
+  }
+  if(value)saved.set(name,value)
+  else saved.delete(name)
+  db.authorMatches=[...saved]
+  save()
+  let mode=formats.indexOf(current)
+  match=authorChoices(rows)
+  formats=formatAPA(rows,match)
+  latestAttempt++
+  buttons.forEach((b,j)=>{attempts[j]=latestAttempt;resetFeedback(j)})
+  showPreview(Math.max(mode,0))
+ }
+})
 function richHTML(entry){
  return '<!doctype html><html><head><meta charset="utf-8"></head><body><div style="font-size:12pt;font-family:Times New Roman,serif">'+entry.rich+'</div></body></html>'
 }
