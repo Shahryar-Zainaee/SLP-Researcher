@@ -1,1 +1,1266 @@
 
+
+
+
+<!-- Copyright (c) 2026 Shahryar Zainaee -->
+
+
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width, initial-scale=1"><title>OhCite! Reference library</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#182b44;font:16px/1.48 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;--blue:#1964c7;--line:#dce6f2;--muted:#576e8b}button,input,select,textarea{font:inherit;color:inherit}button,select{cursor:pointer}button,.line,header,.brand,label.pick{display:flex;align-items:center;gap:9px}button,select,input,textarea,.search,label.pick{border:1px solid #ceddf0;background:white;border-radius:9px;padding:10px 14px;font-size:14px}button{font-weight:550;justify-content:center;white-space:nowrap}button:hover,label.pick:hover{background:#edf5ff}button:disabled{opacity:.45;cursor:default}button.primary{background:var(--blue);color:white;border-color:transparent}button.primary:hover{background:#114caa}svg{width:18px;height:18px;flex:none;vertical-align:middle}button.flat{border:0;background:transparent;padding:7px;color:var(--muted)}button.flat:hover{background:#deedff;color:var(--blue)}aside{position:fixed;inset:0 auto 0 0;width:246px;background:#f1f7ff;border-right:1px solid var(--line);display:flex;flex-direction:column;padding:22px 17px 18px;overflow:auto}.brand{font: bold 32px Georgia;letter-spacing:-1px;margin:0 12px 22px;color:#123568}.brand svg{width:34px;height:36px}aside button.nav{width:100%;border:none;background:none;color:#435a78;justify-content:start;font-size:15px;font-weight:500;gap:12px;padding:9px 13px;margin:3px 0}aside button.nav:hover{background:#e2efff}aside button.active{background:#d8eaff;color:#144da3;font-weight:600}.fill{flex:1;min-width:0}.nav span{text-overflow:ellipsis;overflow:hidden;text-align:left}small,.sub{font-size:13px;color:var(--muted);font-weight:400}.cap{font-size:12px;font-weight:650;text-transform:uppercase;letter-spacing:1.35px;color:#586e8c;padding:0 12px}.groups{margin:16px 0 6px;padding-right:6px}.foot{border-top:1px solid #d6e5f7;margin-top:25px;padding-top:13px}.privacy{margin:16px 13px 0;font-size:13px;color:#556b8a}main{margin-left:246px;padding:39px clamp(24px,4vw,76px);max-width:1570px}h1,h2,p{margin:0}h1{font:normal 36px Georgia;letter-spacing:-1.1px;overflow-wrap:anywhere}h2{font:normal 26px Georgia}header{gap:12px;margin-bottom:29px}.search{padding:0 14px;color:#576e8b;display:flex;align-items:center;gap:9px}.search input{width:100%;border:0;outline:none;padding:11px 0;color:#203655}.search:focus-within{border-color:var(--blue)}select{appearance:none;padding-right:35px;background:white url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 16 16'%3E%3Cpath d='M4 6l4 4 4-4' fill='none' stroke='%23455b5c' stroke-width='1.5'/%3E%3C/svg%3E") no-repeat right 12px center}.bar{margin-bottom:21px}.row{display:grid;align-items:center;grid-template-columns:22px minmax(0,1fr) 65px 34px 36px;gap:14px;border-bottom:1px solid var(--line);padding:19px 10px}.row.head{padding:11px 10px;color:#556c8b;font-size:13px;background:#f4f8fe;border-radius:7px 7px 0 0;font-weight:550}.row:not(.head):hover,.selected{background:#f7fbff}input[type=checkbox]{accent-color:#1964c7;width:16px;height:16px;margin:0;cursor:pointer}.paper{display:block;white-space:normal;text-align:left;border:0;background:none;padding:0;overflow-wrap:anywhere;font-size:16px;line-height:1.4}.paper:hover{background:none;color:var(--blue)}.by{display:block;font-size:14px;color:#536985;font-weight:400;margin-top:5px}.year{font-size:14px}.gold svg{fill:#e9ae46;color:#d99a33}.hint{color:#536b86;font-size:14px;margin-top:7px}.hint button{display:inline;padding:0 4px;font-size:13px;color:var(--blue);border:none;text-decoration:underline;background:none}.empty{text-align:center;padding:70px 5px;color:#586e89}.empty h2{color:#253b57;margin:12px 0}.empty button{margin:22px auto}.empty svg{width:34px;height:34px}dialog{border:none;padding:26px;border-radius:16px;margin:auto;color:inherit;width:min(540px,94vw);max-height:90dvh;box-shadow:0 25px 80px #122a5830}dialog::backdrop{background:#10253555}dialog header{margin-bottom:18px}dialog input:not([type=checkbox]),textarea,dialog select{width:100%;margin-top:5px}textarea{resize:vertical}label{display:block;font-size:14px;font-weight:550;margin:13px 0}label.pick{padding:23px;justify-content:center;border:1px dashed #83b4ef;background:#f5faff;color:#1856ad;cursor:pointer}footer{display:flex;gap:9px;justify-content:end;margin-top:20px;flex-wrap:wrap}#msg{background:#163466;color:white;position:fixed;bottom:22px;left:50%;transform:translateX(-50%);border-radius:9px;padding:12px 18px;z-index:5;font-size:14px}#msg:empty{display:none}.danger{color:#ad3939}.preview{background:#f1f7ff;padding:14px;border-radius:8px;font-size:15px;overflow-wrap:anywhere;margin:12px 0}.preview p+p{margin-top:14px}#menu{display:none}.wrap{flex-wrap:wrap}.action{margin:12px 0}.short{max-width:46%}
+@media(max-width:960px){aside{width:213px}main{margin-left:213px;padding:30px 22px}.row{gap:8px}h1{font-size:30px}}
+@media(max-width:800px){aside{display:none}aside.open{display:flex;z-index:3;box-shadow:0 0 0 100vw #17253555;width:255px}main{margin:0;padding:22px 16px}#menu{display:flex}header{gap:6px;flex-wrap:wrap;margin-bottom:19px}h1{font-size:26px}header button{padding:10px}.row{grid-template-columns:18px minmax(0,1fr) 39px 30px 30px;padding:15px 2px;gap:5px}.bar{flex-wrap:wrap}.bar .search{flex-basis:100%}.bar select{flex:1;min-width:0}.paper{font-size:15px}.by{font-size:13px}.row.head{padding:9px 2px}.long{display:none}dialog{padding:20px}.action{flex-wrap:wrap}.hint{font-size:13px}}
+#records{max-height:27dvh;overflow:auto}#records label{padding:9px 0;margin:0;border-bottom:1px solid var(--line)}#records label:hover{background:#f3f8ff}#records small{display:block;margin-top:3px}#import .long,#add .long{margin-left:-5px}@media(max-width:1080px){#import .long,#add .long{display:none}} .groupRow{gap:0}.groupRow .nav{flex:1;min-width:0;padding:7px 9px}.groupRow .trash{padding:7px;color:#647fa0}.trash:hover{color:#ad3939!important;background:#fceeee!important}.trash svg{width:15px;height:15px}.groupRow .nav svg{color:#287bd3}.action{flex-wrap:wrap;position:sticky;top:0;background:white;padding:9px 0;z-index:1}.action button{padding:8px 11px}.action small{min-width:75px}.chip{display:inline-block;margin:7px 5px 0 0;background:#e3f0ff;color:#1d559b;font-size:12px;padding:3px 8px;border-radius:6px;font-weight:500;max-width:100%;overflow-wrap:anywhere}.options{max-height:32vh;overflow:auto}.options label{padding:8px 4px;border-bottom:1px solid var(--line);margin:0;overflow-wrap:anywhere}h3{font-size:15px;margin:20px 0 5px}aside>*{flex-shrink:0}aside>.fill{min-height:10px}.foot{margin-top:12px}.groups{margin:12px 0 2px}aside button.nav{padding:7px 11px}
+.dupCard{display:flex;align-items:flex-start;gap:12px;padding:14px;border:1px solid var(--line);border-radius:10px;cursor:pointer;overflow-wrap:anywhere}.dupCard:has(input:checked){background:#edf5ff;border-color:var(--blue)}dialog .dupCard input[type=radio]{width:auto;margin-top:4px;flex:none;accent-color:var(--blue)}.dupCard span{min-width:0}.dupCard small{display:block;margin-top:5px}aside{overflow:hidden;padding-bottom:10px}.sideScroll{flex:1 1 auto;min-height:0;overflow-y:auto;display:flex;flex-direction:column;scrollbar-width:thin}.sideScroll>*{flex-shrink:0}.sideScroll>.fill{flex:1 0 10px}aside button.restart{color:#a52c3b;margin:10px 0 0;padding:11px 12px;border-top:1px solid #d6e5f7;border-radius:0}aside button.restart:hover{background:#fff0f2;border-radius:8px}.brand{font-size:30px}.privacy{margin-bottom:8px}button:focus-visible{outline:2px solid #1964c7;outline-offset:-2px}.credit{font-size:12px;color:#516886;line-height:1.5;text-align:center;margin-top:5px}.groups.cap{font-size:12px;letter-spacing:.45px!important;padding-left:0!important}.groups.cap button.flat:last-child{padding:3px}.apaPreview{border:1px solid #ceddf0;border-radius:8px;padding:14px;max-height:43dvh;overflow:auto;overflow-wrap:anywhere;margin:12px 0;user-select:text}.apaPreview p{white-space:normal}.apaPreview a{color:#134d99}#apaNote{font-size:13px;color:#546682}dialog:has(.apaPreview){width:min(680px,95vw)}html{box-sizing:border-box;-webkit-text-size-adjust:100%}
+main,dialog,header,footer,.line,.bar,.paper,.row>*{min-width:0}
+dialog{max-height:92vh;max-height:92dvh;overflow-y:auto;overscroll-behavior:contain;overflow-wrap:anywhere}
+dialog:not([open]){display:none}
+dialog[open].fallback{display:block;position:fixed;inset:0;z-index:20;height:fit-content;box-shadow:0 0 0 150vmax #10253566}
+body:has(dialog[open]){overflow:hidden}
+dialog>header{position:sticky;top:-26px;background:white;z-index:2;padding:12px 0;margin:-12px 0 4px;flex-wrap:nowrap}
+#form footer{position:sticky;bottom:-26px;padding:12px 0;background:white;border-top:1px solid var(--line);z-index:1}
+dialog input,dialog select,dialog textarea,.search input{min-width:0;max-width:100%}
+dialog input[type=checkbox]{flex:none}
+dialog button{white-space:normal;overflow-wrap:anywhere}
+dialog select{overflow:hidden;text-overflow:ellipsis}
+.keyPanel{border:1px solid #cfe2fb;background:#f5f9ff;border-radius:12px;padding:12px;margin:15px 0}
+.keyPanel h3{margin:0 0 7px;font-size:15px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:5px}
+#chosenLabels{display:flex;flex-wrap:wrap;gap:5px;max-height:14vh;overflow:auto}
+#chosenLabels button{padding:5px 8px;border:0;background:#dcecff;color:#154c8b;font-size:13px;max-width:100%;display:block;text-align:left}
+#labelText{margin:0;padding:10px}
+.keyPanel .line{margin:9px 0}
+#labelOptions{display:flex;gap:5px;flex-wrap:wrap;max-height:16vh;min-height:0;overflow:auto}
+#labelOptions label{display:flex;gap:7px;align-items:center;padding:6px 9px;margin:0;border-radius:7px;cursor:pointer;background:white;border:1px solid #dbe5f3;max-width:100%;font-weight:400}
+#labelOptions label:has(:checked){border-color:#8ab8f1;color:#134b94}
+#labelOptions span{min-width:0;overflow-wrap:anywhere}
+.keyPanel>small{display:block;margin-top:7px}
+#actions .action{max-width:100%}
+#msg{max-width:92vw;overflow-wrap:anywhere}
+#side .sideScroll{min-width:0}
+#side .nav{min-width:0}
+#hideSide{display:none}
+#records{max-height:27vh}
+.dupCard,.apaPreview{min-width:0}
+.apaPreview{max-height:43vh}
+#keywordsList{max-height:43vh}
+@media(min-width:1800px){main{max-width:1850px;padding-inline:5vw}}
+@media(max-width:1080px){.bar{flex-wrap:wrap}.bar .search{flex-basis:100%}.bar select{flex:1;min-width:0}}
+@media(max-width:800px){
+aside.open{width:min(290px,95vw)}
+#hideSide{display:flex;margin-left:auto}
+dialog>header{top:-20px}
+#form footer{bottom:-20px}
+dialog input:not([type=checkbox]),dialog select,textarea,.search input{font-size:16px}
+main>header{row-gap:13px}
+#add,#import{min-height:42px}
+}
+@media(max-width:550px){
+main{padding:16px 12px}
+main>header>.fill{flex-basis:calc(100% - 48px)}
+#add,#import{flex:1;white-space:normal;gap:6px}
+#add .long,#import .long{display:inline;margin:0}
+.row{grid-template-columns:20px minmax(0,1fr) 34px 34px;grid-template-rows:auto auto;gap:3px 5px}
+.row .year{grid-column:2;grid-row:2;color:#576e8b}
+.row>button.flat{grid-row:1 / 3}
+.row>button.flat:nth-last-child(2){grid-column:3}
+.row>button.flat:last-child{grid-column:4}
+.row.head span:nth-child(3){display:none}
+.row.head{grid-template-rows:auto}
+dialog{padding:14px;width:96vw;max-width:96vw}
+dialog>header{top:-14px}
+#form footer{bottom:-14px}
+dialog footer button{padding:9px 10px}
+.keyPanel{padding:9px}
+#form footer{gap:5px}
+#labelText{font-size:16px}
+.action button{padding:8px}
+#msg{width:max-content}
+}
+@media(max-height:540px),(max-width:370px){
+#form footer,dialog>header,.action{position:static}
+#labelOptions,#chosenLabels{max-height:110px}
+.sideScroll .brand{margin-bottom:10px}
+}
+@media(max-width:370px){#import .long,#add .long{display:none}.bar select{flex-basis:100%}#form footer button{flex:1;padding:8px 5px}.keyPanel .line{flex-wrap:wrap}#labelText{flex-basis:100%}}
+@media(pointer:coarse){#labelOptions label,.groupRow button,.action button,#chosenLabels button{min-height:40px}input[type=checkbox]{width:19px;height:19px}}
+textarea[name="author"]{display:block;font-family:inherit;font-size:16px;font-weight:400;line-height:1.55;resize:vertical;min-height:6em;overflow-wrap:anywhere;margin-bottom:6px}#docDetails{background:#f2f7ff;border-left:3px solid #8db9f2;padding:10px 15px;border-radius:0 9px 9px 0;font-size:14px;line-height:1.75;color:#375374;margin:-9px 0 20px;overflow-wrap:anywhere}#docDetails strong{color:#183e6c}#docDetails button{display:inline-flex;vertical-align:middle;background:transparent;border:0;padding:3px 7px;color:#165bab;gap:5px;font-size:13px}#docDetails button:hover{background:#dceaff}#docDetails svg{width:15px;height:15px}#addressText{user-select:all}@media(max-width:550px){#docDetails{padding:9px 10px;margin-top:0}#docDetails button{min-height:35px}}
+.citationActions{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px}
+.citationActions .citationCopy{flex:1 1 155px;min-width:0;white-space:normal;min-height:44px;gap:6px;line-height:1.25;text-align:center}
+.citationActions .citationCopy.copied,.citationActions .citationCopy.copied:hover,.citationActions .citationCopy.copied:focus{background:#16803d;border-color:#16803d;color:#fff}
+.citationPreviewLabel{font-weight:600;font-size:13px;color:#536b86}
+.citationPreviewLabel+.apaPreview{margin-top:6px}
+@media(max-width:550px){.citationActions .citationCopy{flex-basis:100%}}
+
+
+.metadataWarning{color:#965900;font-weight:600;display:block;margin:6px 0 0}.metadataWarning[hidden]{display:none}
+</style>
+<aside id="side"></aside><main><header><button id="menu" class="flat" aria-label="Open menu" onclick="document.getElementById('side').classList.add('open')"></button><div class="fill"><h1 id="title"></h1><div id="count" class="hint"></div></div><button onclick="edit()" id="add"></button><button class="primary" onclick="importBox()" id="import"></button></header>
+<section id="docDetails" aria-label="Current library"></section><div class="line bar"><div class="search fill"><span id="glass"></span><input id="query" type="search" aria-label="Search references" placeholder="Search by title, author, DOI or keyword"></div><select aria-label="Filter by type" id="kind"></select><select aria-label="Sort references" id="sort"><option>Recently added</option><option>Newest year</option><option>Oldest year</option><option>Title A–Z</option><option>Author A–Z</option></select></div>
+<div id="actions"></div><div id="list"></div></main><dialog id="box"></dialog><div id="msg" role="status"></div>
+<script>
+const $=id=>document.getElementById(id),esc=s=>String(s??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;').replaceAll("'","&#39;")
+const paths={menu:'M3 6h18M3 12h18M3 18h18',books:'M4 4v16M9 4v16M13 5l5 15M15 4l5 15',star:'M12 2l3 6.5 7 1-5 5 1.2 7-6.2-3.4-6.2 3.4 1.2-7-5-5 7-1z',clock:'M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0M12 6v6l4 2',folder:'M2 19V5q0-1 1-1h6l3 3h9q1 0 1 1v11q0 1-1 1H3q-1 0-1-1Z',plus:'M4 12h16M12 4v16',search:'M17 10a7 7 0 1 1-14 0 7 7 0 1 1 14 0M15 15l6 6',up:'M12 16V3M7 8l5-5 5 5M3 15v5h18v-5',down:'M12 3v13M7 11l5 5 5-5M3 16v5h18v-5',lock:'M5 10H19V21H5ZM8 10V7a4 4 0 1 1 8 0v3M12 15v2',close:'M6 6l12 12M18 6L6 18',cite:'M4 6h6v7q0 5-6 6l3-6H4zM14 6h6v7q0 5-6 6l3-6h-3z',copy:'M9 8h12v13H9ZM15 5V3H3v13h3',sample:'M3 4h6q3 0 3 3 0-3 3-3h6v15h-6q-3 0-3 2 0-2-3-2H3zM12 7v14'}
+const icon=k=>'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="'+paths[k]+'"/></svg>',btn=(i,t,fn,c='')=>'<button type="button" class="flat '+c+'" title="'+t+'" aria-label="'+t+'" onclick="'+fn+'">'+icon(i)+'</button>'
+const types={article:'Journal article',book:'Book',incollection:'Book chapter',inproceedings:'Published conference paper',presentation:'Conference presentation or poster',webpage:'Webpage',software:'Software or app',phdthesis:'Doctoral dissertation',thesis:'Master’s thesis',techreport:'Report',misc:'Other'}
+$('menu').innerHTML=icon('menu');$('glass').innerHTML=icon('search');$('import').innerHTML=icon('up')+'Import<span class="long">references</span>';$('add').innerHTML=icon('plus')+'Manual<span class="long">entry</span>'
+let timer,db={refs:[],folders:[]},view=-1,shown=[],sel=new Set(),seq=0
+function toast(s){clearTimeout(timer);$('msg').textContent=s;timer=setTimeout(()=>$('msg').textContent='',3600)}
+try{let data=localStorage.getItem('folio.library.2');if(data)db=JSON.parse(data)}catch{toast("Could not load browser data. Open a saved library.")}
+
+
+
+
+
+
+
+
+
+const lib=()=>db,refs=()=>db.refs,box=$('box')
+paths.tag='M3 3h9l10 10-9 9L3 12zM7 7h1v1H7z'
+paths.bin='M3 6h18M9 6V3h6v3M6 6l1 15h10l1-15M10 10v7m4-7v7'
+function attachKeywords(data,r){
+if(Array.isArray(r.tags))return
+r.tags=[]
+for(let n of String(r.extra?.keywords||r.extra?.keyword||'').split(/[,;|\n]/).map(n=>n.trim()).filter(Boolean)){
+let i=data.tags.findIndex(t=>t.toLowerCase()===n.toLowerCase())
+if(i<0)i=data.tags.push(n)-1
+if(!r.tags.includes(i))r.tags.push(i)
+}
+}
+function migrate(data){
+if(data.tags===undefined)data.tags=[]
+if(!Array.isArray(data.tags)||data.tags.some(n=>typeof n!=='string'||!n.trim()))throw Error('Invalid keyword list.')
+for(let r of data.refs){
+if(r.tags!==undefined&&(!Array.isArray(r.tags)||r.tags.some(i=>!Number.isInteger(i)||i<0||i>=data.tags.length)))throw Error('Invalid keyword assignment.')
+attachKeywords(data,r)
+}
+return data
+}
+migrate(db)
+function tagNames(r){return (r.tags||[]).map(i=>db.tags[i]).filter(Boolean)}
+function chips(r){return tagNames(r).map(t=>'<span class="chip">'+esc(t)+'</span>').join('')}
+function heading(tag){return tag?'keyword':'collection'}
+function items(tag){return tag?db.tags:db.folders}
+function codeFor(tag,i){return tag?-4-i:i}
+function selectKeywords(tag=true){
+const noun=heading(tag),entries=items(tag).map((name,i)=>'<label class="line"><input type="checkbox" value="'+i+'"><span style="overflow-wrap:anywhere;min-width:0">'+esc(name)+'</span></label>').join('')
+modal('Select '+noun+'s','<p class="hint">Removing '+noun+'s keeps all references in your library.</p><label class="line"><input type="checkbox" id="allKeys">Select all</label><div id="keywordsList" class="options" style="max-height:43dvh">'+entries+'</div><footer><button type="button" onclick="box.close()">Cancel</button><button class="danger" disabled id="deleteKeys">Delete selected</button></footer>')
+const all=$('allKeys'),remove=$('deleteKeys'),list=$('keywordsList'),checks=Array.from(list.querySelectorAll('input'))
+const picked=()=>new Set(checks.filter(c=>c.checked).map(c=>Number(c.value)))
+function update(){
+let n=picked().size
+all.checked=n===checks.length
+all.indeterminate=n>0&&!all.checked
+remove.disabled=!n
+remove.textContent=n?'Delete selected ('+n+')':'Delete selected'
+}
+all.onchange=()=>{for(let c of checks)c.checked=all.checked;update()}
+list.onchange=update
+remove.onclick=()=>{if(dropGroups(tag,picked()))box.close()}
+}
+function dropKeywords(indices){return dropGroups(true,indices)}
+function dropGroups(tag,indices){
+const key=tag?'tags':'folders',noun=heading(tag)
+const names=db[key].filter((_,i)=>indices.has(i)),n=names.length
+if(!n)return false
+const summary=names.slice(0,6).join(', ')+(n>6?' and '+(n-6)+' more':'')
+if(!confirm('Delete '+n+' '+noun+(n===1?'':'s')+' from the library?\n\n'+summary+'\n\nAll references will be kept.'))return false
+const next=[],map=new Map()
+db[key].forEach((name,i)=>{if(!indices.has(i)){map.set(i,next.length);next.push(name)}})
+for(let r of db.refs)r[key]=r[key].filter(i=>map.has(i)).map(i=>map.get(i))
+db[key]=next
+if(tag?view<=-4:view>=0){const old=tag?-4-view:view;view=map.has(old)?codeFor(tag,map.get(old)):-1}
+save();toast(n+' '+noun+(n===1?'':'s')+' deleted')
+return true
+}
+function removeGroup(tag,i){return dropGroups(tag,new Set([i]))}
+function manage(tag,batch=false){
+let noun=heading(tag),a=items(tag),key=tag?'tags':'folders',rows=chosen()
+let title=batch?(tag?'Label references':'Add to collection'):(tag?'New keyword':'New collection')
+let content=batch&&a.length?'<div class="options">'+a.map((n,i)=>'<label><input type="checkbox" name="pick" value="'+i+'"> '+esc(n)+'</label>').join('')+'</div>':''
+modal(title,'<form id="groupForm">'+(batch?'<p class="hint">'+rows.length+' selected. Choose existing '+noun+'s or create a new one.</p>':'')+content+'<label>New '+noun+'<input id="newName" maxlength="100" '+(content?'':'required')+' placeholder="'+(tag?'e.g. Dual task':'e.g. Literature review')+'"></label><footer><button type="button" onclick="box.close()">Cancel</button><button class="primary">'+(batch?'Apply':'Create')+'</button></footer></form>')
+$('groupForm').onsubmit=e=>{
+e.preventDefault()
+let name=$('newName').value.trim(),indices=new FormData(e.target).getAll('pick').map(Number),newItem=false
+if(name){
+let i=a.findIndex(n=>n.toLowerCase()===name.toLowerCase())
+if(i<0){newItem=true;i=a.length}else if(!batch)return alert('That '+noun+' already exists.')
+if(!indices.includes(i))indices.push(i)
+}
+if(!indices.length)return alert('Select or enter a '+noun+'.')
+let list=indices.map(i=>a[i]??name).join(', ')
+if(!confirm(batch?'Add “'+list+'” to '+rows.length+' selected reference'+(rows.length===1?'':'s')+'?':'Create '+noun+' “'+name+'”?'))return
+if(newItem)a.push(name)
+for(let r of batch?rows:[])r[key]=[...new Set([...r[key],...indices])]
+box.close();if(!batch)go(codeFor(tag,indices[0]));else sel.clear()
+save();toast(batch?'References updated':title+' created')
+}
+}
+function deleteSelected(){
+let n=sel.size
+if(!n||!confirm('Delete '+n+' selected reference'+(n===1?'':'s')+' from the entire library and all collections? This cannot be undone.'))return
+db.refs=db.refs.filter(r=>!sel.has(r));sel.clear();save();toast(n+' deleted')
+}
+function toRIS(r){
+let pairs=[],add=(k,v)=>{if(v)pairs.push(k+'  - '+String(v).replace(/[\r\n]+/g,' '))}
+add('TY',({article:'JOUR',book:'BOOK',incollection:'CHAP',inproceedings:'CPAPER',presentation:'CONF',webpage:'ELEC',software:'COMP',thesis:'THES',phdthesis:'THES',techreport:'RPRT'})[r.type]||'GEN')
+add('TI',r.title);people(r.author).forEach(a=>add('AU',a.group?a.last:a.full));add('PY',r.year);add('DA',r.date);add('A2',r.editor);add('ET',r.edition)
+add('JF',r.journal);add('T2',r.booktitle||r.website||r.conference);add('CY',r.location);add('M3',r.description);add('DB',r.archive);add('M1',r.publicationnumber);add('VL',r.volume);add('IS',r.number)
+let eid=articleNumberCandidate(r),rawPages=r.pages||'';if(eid&&normalizeArticleNumber(rawPages)===eid)rawPages=''
+let [start,end]=rawPages.split(/\s*[-–—]+\s*/,2)
+add('C7',eid);add('SP',start);add('EP',end);add('PB',r.publisher||r.school);add('DO',r.doi);add('UR',r.url);add('AB',r.extra?.abstract);add('SN',r.extra?.isbn||r.extra?.issn)
+tagNames(r).forEach(t=>add('KW',t))
+return pairs.join('\r\n')+'\r\nER  -\r\n'
+}
+function exportSelection(){
+let rows=chosen()
+if(!rows.length||!confirm('Export '+rows.length+' selected reference'+(rows.length===1?'':'s')+' and their keyword labels as a RIS file?'))return
+downloadFile('OhCite_selected.ris',rows.map(toRIS).join('\r\n'),'application/x-research-info-systems')
+}
+function duplicatePairs(records){
+const norm=value=>String(value||'').normalize('NFKD').toLowerCase().replace(/\p{M}/gu,'').replace(/[^\p{L}\p{N}]+/gu,' ').trim()
+const index=new Map(),pairs=[]
+for(let r of records){
+const id=doi(r).replace(/^https?:\/\/(dx\.)?doi\.org\//,'').trim()
+const pmid=String(r.extra?.pmid||'').trim()
+const title=norm(r.title),author=norm(names(r)[0]),year=norm(r.year)
+const keys=[]
+if(id)keys.push(['doi:'+id,'Same DOI'])
+if(pmid)keys.push(['pmid:'+pmid,'Same PubMed ID'])
+if(title&&year)keys.push(['year:'+title+'|'+year,'Same title and year'])
+if(title&&author)keys.push(['author:'+title+'|'+author,'Same title and first author'])
+if(title.length>=20)keys.push(['title:'+title,'Same title'])
+let seen=new Map()
+for(let [key,reason] of keys){
+let other=index.get(key)
+if(!other){index.set(key,r);continue}
+if(!seen.has(other))seen.set(other,[])
+seen.get(other).push(reason)
+}
+for(let [other,why] of seen){
+let conflict=!!((id&&doi(other)&&id!==doi(other).replace(/^https?:\/\/(dx\.)?doi\.org\//,'').trim())||(pmid&&other.extra?.pmid&&pmid!==String(other.extra.pmid).trim()))
+pairs.push({a:other,b:r,why:why[0],conflict})
+}
+}
+return pairs.sort((x,y)=>Number(x.conflict)-Number(y.conflict)||Number(y.why==='Same DOI')-Number(x.why==='Same DOI'))
+}
+function combineRecords(keep,remove){
+for(let k of Object.keys(fields))if(!keep[k]&&remove[k])keep[k]=remove[k]
+keep.extra={...keep.extra}
+for(let [k,v] of Object.entries(remove.extra||{}))if(!keep.extra[k])keep.extra[k]=v
+keep.folders=[...new Set([...keep.folders,...remove.folders])]
+keep.tags=[...new Set([...keep.tags,...remove.tags])]
+keep.fav=!!(keep.fav||remove.fav)
+db.refs=db.refs.filter(r=>r!==remove)
+sel.delete(remove)
+}
+function checkDuplicates(){
+if(!confirm('Check all '+db.refs.length+' references for duplicates? Nothing will be changed during the scan.'))return
+$('side').classList.remove('open')
+let pairs=duplicatePairs(db.refs),position=0,merged=0
+function card(r,i){
+let citeInfo=[r.journal||r.booktitle,r.publisher,r.volume,r.number,r.pages].filter(Boolean).join(' · ')
+let info=[r.author||'Unknown author',r.year||'No year',citeInfo,r.doi&&'DOI '+r.doi,r.extra?.pmid&&'PMID '+r.extra.pmid,r.url,r.key&&'Key '+r.key,r.folders.map(n=>db.folders[n]).join(', '),tagNames(r).join(', ')].filter(Boolean)
+return '<label class="dupCard"><input name="primaryRecord" type="radio" value="'+i+'"><span><strong>'+esc(r.title)+(r.fav?' ★':'')+'</strong><small>'+info.map(esc).join('<br>')+'</small></span></label>'
+}
+function show(){
+let pair=pairs[position]
+if(!pair){
+modal('Duplicate check','<p>'+(merged?merged+' merged. ':'')+((pairs.length||merged)?'Review complete. Skipped references are unchanged.':'No possible duplicates found among '+db.refs.length+' references.')+'</p><footer><button class="primary" onclick="box.close()">Done</button></footer>')
+return
+}
+let {a,b,why,conflict}=pair
+modal('Check duplicates','<p><strong>'+esc(why)+'</strong> · Pair '+(position+1)+' of '+pairs.length+'</p><p class="hint">'+(conflict?'These records have different DOIs or PubMed IDs. Verify both before merging.':'Select the version to keep, or skip this pair.')+'</p><form id="dupForm">'+card(a,0)+card(b,1)+'<p class="hint">The selected version wins when details differ. OhCite! fills missing fields and keeps collections, keywords and favorites from both.</p><footer><button type="button" id="skipPair">Skip</button><button class="primary" id="mergePair" disabled>Merge</button></footer></form>')
+$('skipPair').onclick=()=>{position++;show()}
+$('dupForm').onchange=()=>{$('mergePair').disabled=false}
+$('dupForm').onsubmit=e=>{
+e.preventDefault()
+let choice=new FormData(e.target).get('primaryRecord')
+if(choice===null)return
+let [keep,remove]=choice==='0'?[a,b]:[b,a]
+if(!confirm('Merge these references into “'+keep.title+'”? The other record will be removed. Conflicting details from that record will be lost.'))return
+combineRecords(keep,remove);save();merged++
+let reviewed=pairs.slice(0,position)
+pairs=duplicatePairs(db.refs).filter(p=>!reviewed.some(old=>old.a===p.a&&old.b===p.b))
+position=0;show()
+}
+}
+show()
+}
+
+function startCite(rows){if(confirm('Prepare a citation for '+rows.length+' reference'+(rows.length===1?'':'s')+'?'))cite(rows)}
+
+function libraryName(now=new Date()){
+const pad=n=>String(n).padStart(2,'0')
+return 'OhCite_'+pad(now.getMonth()+1)+'_'+pad(now.getDate())+'_'+now.getFullYear()+'_library.json'
+}
+paths.restart='M3 4v6h6M3 10a9 9 0 1 1 2 8'
+function restartLibrary(){
+if(busy||restoring){toast('Finish the current file operation first.');return}
+if(!confirm('Restart OhCite!? This will clear '+db.refs.length+' references, '+db.folders.length+' collections and '+db.tags.length+' keywords from this browser. Saved files on disk will stay intact.'))return
+if(!confirm('Delete everything in the current library and start empty? Unsaved changes cannot be recovered.'))return
+const empty={refs:[],folders:[],tags:[]}
+try{localStorage.setItem('folio.library.2',JSON.stringify(empty))}
+catch{alert('Could not clear browser storage. Restart canceled.');return}
+activeDoc={};restoredCopy=false;directory=null;storeWarning="";destinationEpoch++;routeStore("clear").catch(()=>{})
+try{localStorage.removeItem(locationKey);localStorage.removeItem(addressKey)}catch{}
+db=empty;handle=null;stamp=0;filename=libraryName();baseline=JSON.stringify(db)
+$('sort').selectedIndex=0;go();toast('OhCite! restarted with an empty library.')
+}
+let handle=null,filename=libraryName(),stamp=0,baseline=db.refs.length||db.folders.length||db.tags.length?'':JSON.stringify(db),busy=false
+const changed=()=>JSON.stringify(db)!==baseline
+const locationKey='ohcite.currentDocument.v1',addressKey='ohcite.addresses.v1'
+function storedObject(key){
+try{return JSON.parse(localStorage.getItem(key)||'{}')||{}}catch{return {}}
+}
+let activeDoc=storedObject(locationKey)
+if(activeDoc)delete activeDoc.path
+if(typeof activeDoc.name!=='string'||!activeDoc.name)activeDoc={}
+else filename=activeDoc.name
+let restoredCopy=!!activeDoc.name
+if(restoredCopy&&!activeDoc.dirty)baseline=JSON.stringify(db)
+function rememberDocument(){
+try{localStorage.setItem(locationKey,JSON.stringify({...activeDoc,dirty:changed()}))}catch{}
+}
+let directory=null,restoring=false,storeWarning='',destinationEpoch=0
+const supportsFolder=()=>typeof globalThis.showDirectoryPicker==='function'
+function routeStore(action,value){
+return new Promise((resolve,reject)=>{
+if(typeof indexedDB==='undefined')return reject(Error('No browser database'))
+const request=indexedDB.open('OhCiteLocalDestinations',1)
+request.onupgradeneeded=()=>request.result.createObjectStore('locations')
+request.onerror=()=>reject(request.error)
+request.onblocked=()=>reject(Error('Database busy'))
+request.onsuccess=()=>{
+const connection=request.result
+try{
+const tx=connection.transaction('locations',action==='get'?'readonly':'readwrite'),store=tx.objectStore('locations')
+const operation=action==='get'?store.get('active'):action==='clear'?store.clear():store.put(value,'active')
+tx.oncomplete=()=>{connection.close();resolve(operation.result)}
+tx.onabort=()=>{connection.close();reject(tx.error)}
+}catch(e){connection.close();reject(e)}
+}
+})
+}
+async function rememberRoute(){
+const epoch=++destinationEpoch
+storeWarning=''
+const token=Date.now()+'-'+Math.random()
+activeDoc.route=directory||handle?token:''
+activeDoc.folder=directory?.name||''
+activeDoc.stamp=stamp
+rememberDocument()
+try{
+if(directory||handle)await routeStore('put',{token,directory,handle,name:filename,stamp})
+else await routeStore('clear')
+}catch{
+if(epoch===destinationEpoch&&(directory||handle))storeWarning='Location available for this session only. Reconnect after reopening.'
+}
+}
+async function restoreRoute(){
+if(!activeDoc.route||activeDoc.download)return
+const epoch=destinationEpoch
+restoring=true
+try{
+let saved=await routeStore('get')
+if(epoch!==destinationEpoch)return
+if(saved?.token===activeDoc.route&&saved.name===filename){
+handle=saved.handle||null;directory=saved.directory||null;stamp=saved.stamp||0
+}
+}catch{}finally{
+restoring=false
+if(!directory&&!handle&&activeDoc.route)storeWarning='Reconnect the folder or use Save as before saving.'
+documentDetails()
+}
+}
+function setDocument(file,download=false){
+activeDoc={name:file.name,download}
+restoredCopy=false
+rememberDocument()
+}
+async function allowWrite(entry){
+if(!entry?.queryPermission)return
+const opts={mode:'readwrite'}
+if(await entry.queryPermission(opts)==='granted')return
+if(await entry.requestPermission(opts)!=='granted')throw Error('Write permission is needed. Grant access or choose another location with Save as.')
+}
+async function pickRepository(){
+if(busy||restoring)return
+if(!supportsFolder())return alert('This browser cannot select a writable folder. Open OhCite! in desktop Chrome or Edge, or use Save as to download a copy.')
+busy=true
+try{
+const folder=await window.showDirectoryPicker({mode:'readwrite',id:'ohcite-repository',...(directory?{startIn:directory}:{})})
+const name=activeDoc.name||libraryName()
+if(!/^[^\\/]+\.json$/i.test(name))return alert('Choose a JSON filename with Save as first.')
+if(!confirm('Use “'+folder.name+'” for '+name+'? The file will be written when you click Save library.'))return
+let same=false
+if(handle&&folder.resolve)try{let path=await folder.resolve(handle);same=path?.length===1&&path[0]===name}catch{}
+if(!same){handle=null;stamp=0}
+filename=name;directory=folder;activeDoc={name,pending:!same};restoredCopy=false
+await rememberRoute();render();toast('Repository selected. Use Save library to write the file.')
+}catch(e){if(e.name!=='AbortError')alert('Could not select a folder. '+e.message)}
+finally{busy=false}
+}
+async function openRepositoryFolder(){
+if(busy||restoring)return
+const target=directory||handle
+if(!target)return alert('Choose Set repository first.')
+if(typeof window.showOpenFilePicker!=='function'&&typeof window.showDirectoryPicker!=='function'){
+alert('Folder browsing is unavailable in this browser. Try desktop Chrome or Edge.')
+return
+}
+busy=true
+try{
+if(typeof window.showOpenFilePicker==='function'){
+await window.showOpenFilePicker({startIn:target,multiple:false,excludeAcceptAllOption:false})
+}else{
+await window.showDirectoryPicker({startIn:target,mode:'read'})
+}
+toast('Library and save location unchanged.')
+}catch(e){
+if(e.name!=='AbortError')alert('Could not open the saved folder. Use Set repository to reconnect it.')
+}finally{busy=false}
+}
+function documentDetails(){
+const folder=directory?.name
+const status=[restoredCopy?'Browser copy':activeDoc.download?'Download name':'',activeDoc.pending?'Save to create or update the file':changed()?'Unsaved edits':''].filter(Boolean).join(' · ')
+const location=restoring?'Restoring location…':folder||(handle?'Current file’s folder':activeDoc.folder?'Reconnect '+activeDoc.folder:'No folder selected')
+const openButton='<button type="button" title="Browse the repository in the system file dialog. Cancel to return to OhCite!" onclick="openRepositoryFolder()" '+(!directory&&!handle||restoring?'disabled':'')+'>'+icon('folder')+'Open Repository Folder</button>'
+$('docDetails').innerHTML='<div><strong>Current Library Document:</strong> '+esc(activeDoc.name||'Untitled library')+(status?' <small> · '+status+'</small>':'')+'</div><div><strong>Repository folder:</strong> '+esc(location)+' <button type="button" onclick="pickRepository()" '+(restoring?'disabled':'') +'>Set or Change Repository Path</button> '+openButton+'</div>'+(storeWarning?'<small>'+esc(storeWarning)+'</small>':!supportsFolder()?'<small>Direct folder saving requires a compatible browser. You can still download a library copy.</small>':'')
+}
+function libraryButtons(){
+return '<button class="nav" onclick="openLibrary()">'+icon('folder')+'Open library</button><button class="nav" onclick="saveFile(false)">'+icon('down')+'Save library</button><button class="nav" onclick="saveFile(true)">'+icon('copy')+'Save as…</button>'
+}
+function validate(data){
+if(!['OhCite!','Folio'].includes(data?.format)||data.version!==1||!Array.isArray(data.refs)||!Array.isArray(data.folders)||data.folders.some(n=>typeof n!=='string'))throw Error('Choose an OhCite! or Folio JSON backup. For individual citations use Import references.')
+for(let r of data.refs){
+if(!r||typeof r.title!=='string'||!r.title.trim()||typeof r.type!=='string'||!/^\w+$/.test(r.type)||typeof r.key!=='string'||!Array.isArray(r.folders)||r.folders.some(n=>!Number.isInteger(n)||n<0||n>=data.folders.length)||!Number.isFinite(r.added)||Object.keys(fields).some(k=>k in r&&typeof r[k]!=='string')||typeof r.author!=='string'||typeof r.year!=='string'||(r.extra&&Object.values(r.extra).some(v=>typeof v!=='string')))throw Error('Invalid reference in this file. Your current library is unchanged.')
+}
+return migrate({refs:data.refs,folders:data.folders,tags:data.tags})
+}
+async function openLibrary(){
+if(busy||restoring)return
+try{
+let h=null,file
+if(window.showOpenFilePicker)try{[h]=await window.showOpenFilePicker({multiple:false,types:[{description:'OhCite! library',accept:{'application/json':['.json']}}]});file=await h.getFile()}catch(e){if(e.name==='AbortError')return;h=null}
+if(!file){let f=document.createElement('input');f.type='file';f.accept='.json';file=await new Promise(resolve=>{f.onchange=()=>resolve(f.files[0]);f.oncancel=()=>resolve(null);f.click()})}
+if(!file)return
+let next=validate(JSON.parse(await file.text()))
+if(!confirm('Open '+file.name+' with '+next.refs.length+' references and '+next.folders.length+' collections and '+next.tags.length+' keywords? This replaces the current browser copy. '+(changed()?'You have unsaved edits. ':'')+'Cancel to save your current library first.'))return
+let existingDir=null
+if(h&&directory?.resolve)try{let path=await directory.resolve(h);if(path?.length===1)existingDir=directory}catch{}
+directory=existingDir;db=next;handle=h;filename=file.name;stamp=file.lastModified;baseline=JSON.stringify(db);setDocument(file);go(-1);save();await rememberRoute();documentDetails();toast('Library opened')
+}catch(e){alert(e instanceof SyntaxError?'Invalid JSON file. Your current library is unchanged.':e.message)}
+}
+function downloadFile(name,content,type="application/json"){
+let link=document.createElement('a');link.href=URL.createObjectURL(new Blob([content],{type}));link.download=name;link.click();setTimeout(()=>URL.revokeObjectURL(link.href),30000)
+}
+async function saveFile(as){
+if(busy||restoring)return
+const suggested=as?libraryName():activeDoc.name||libraryName()
+if(!as&&activeDoc.route&&!activeDoc.download&&!directory&&!handle)return alert('Reconnect your repository with Set repository, or choose Save as. No file has been written.')
+let h=as?null:handle,dir=as?null:directory
+const direct=!!(dir||h||window.showSaveFilePicker)
+if(!confirm(as?'Choose a new file for this library? Future saves will use the new file.':direct?'Save the library to '+(dir?dir.name+' / ':'')+suggested+'?':'Download a new library copy named '+suggested+'?'))return
+busy=true
+try{
+let snap=JSON.stringify(db),content=JSON.stringify({format:'OhCite!',version:1,savedAt:new Date().toISOString(),...db},null,2)
+if(dir){
+await allowWrite(dir)
+let found
+try{found=await dir.getFileHandle(suggested)}
+catch(e){if(e.name!=='NotFoundError')throw e}
+if(found){
+let same=h&&(h===found||(h.isSameEntry&&await h.isSameEntry(found)))
+if(!same){
+if(!confirm('“'+dir.name+'” already contains “'+suggested+'”. Replace that file with this library? Choose Cancel to leave it untouched.'))return
+h=found
+}
+}else{
+if(h&&!confirm('The previous file is missing from this folder. Create '+suggested+' here?'))return
+h=await dir.getFileHandle(suggested,{create:true})
+}
+}else if(!h&&window.showSaveFilePicker){
+h=await window.showSaveFilePicker({suggestedName:suggested,...(directory||handle?{startIn:directory||handle}:{}),types:[{description:'OhCite! library',accept:{'application/json':['.json']}}]})
+if(directory?.resolve)try{let path=await directory.resolve(h);if(path?.length===1)dir=directory}catch{}
+}
+if(!h){
+let name=suggested
+if(as){let typed=prompt('Name your backup',name);if(!typed?.trim())return;name=typed.trim().replace(/\.json$/i,'')+'.json'}
+downloadFile(name,content)
+if(!handle&&!directory){filename=name;baseline=snap;setDocument({name},true);await rememberRoute()}
+render();toast('Download requested. Check your Downloads folder.');return
+}
+if(!dir)await allowWrite(h)
+if(h===handle&&(await h.getFile()).lastModified!==stamp){alert('This file changed outside OhCite! Open the updated file or use Save as to keep both copies.');return}
+const writer=await h.createWritable()
+try{await writer.write(content);await writer.close()}catch(e){try{await writer.abort()}catch{}throw e}
+const file=await h.getFile()
+if(await file.text()!==content)throw Error('The saved copy could not be verified.')
+handle=h;directory=dir;filename=h.name;stamp=file.lastModified;baseline=snap;setDocument(file)
+await rememberRoute();render();toast('Saved '+filename)
+}catch(e){if(e.name!=='AbortError')alert('Save could not be confirmed. '+e.message+' Try Set repository or Save as.')}
+finally{busy=false}
+}
+function save(){rememberDocument();try{localStorage.setItem('folio.library.2',JSON.stringify(db))}catch{alert('Browser storage unavailable or full. Save a library backup before closing this page.')}render()}
+function go(v=-1){view=v;sel.clear();$('query').value='';$('kind').value='';$('side').classList.remove('open');render()}
+document.querySelector('main').addEventListener('click',e=>{if(!e.target.closest('#menu'))$('side').classList.remove('open')})
+function group(v,r){return v===-1||v===-2&&r.fav||v===-3&&Date.now()-r.added<604800000||(v<=-4?r.tags.includes(-v-4):r.folders.includes(v))}
+function render(){
+documentDetails()
+let folders=lib().folders,labels={'-1':'All references','-2':'Favorites','-3':'Last 7 days'},colors=['#277bd2','#9074c6','#d69142','#5689ba']
+function nav(v,k,n){return '<button class="nav '+(view===v?'active':'')+'" onclick="go('+v+')"><b style="color:'+(v>=0?colors[v%4]:'inherit')+'">'+icon(k)+'</b><span class="fill">'+esc(n)+'</span><small>'+refs().filter(r=>group(v,r)).length+'</small></button>'}
+function section(tag){
+let key=heading(tag),arr=items(tag)
+return '<div class="line groups cap" style="gap:3px;padding-left:6px;padding-right:0;letter-spacing:1px"><span class="fill">'+(tag?'Keywords':'Collections')+'</span>'+'<button class="flat" style="padding:3px;font-size:13px;color:var(--blue)" onclick="selectKeywords('+tag+')" '+(arr.length?'':'disabled')+'>Select</button>'+btn('plus','New '+key,'manage('+tag+')')+'</div>'+arr.map((n,i)=>'<div class="line groupRow">'+nav(codeFor(tag,i),tag?'tag':'folder',n)+btn('bin','Remove '+key,'removeGroup('+tag+','+i+')','trash')+'</div>').join('')
+}
+
+$('side').innerHTML='<div class="sideScroll"><div class="brand"><svg viewBox="0 0 36 36"><path fill="#91ccff" d="M1 7l15 5v22L1 28z"/><path fill="#4297ee" d="M7 2l13 7v22L7 24z"/><path fill="#175fc3" d="M18 11L34 3v23l-16 8z"/><path stroke="white" stroke-width="2" d="M18 11v23"/></svg>OhCite!<button class="flat" id="hideSide" aria-label="Close sidebar" onclick="document.getElementById(&quot;side&quot;).classList.remove(&quot;open&quot;)">'+icon('close')+'</button></div><div class="cap"  style="margin-bottom:10px">My library</div>'+nav(-1,'books',labels[-1])+nav(-2,'star',labels[-2])+nav(-3,'clock',labels[-3])+'<button class="nav" onclick="checkDuplicates()">'+icon('copy')+'Check duplicates</button>'+section(false)+section(true)+'<div class="fill"></div><div class="foot">'+libraryButtons()+'<div class="privacy line">'+icon('lock')+'Private · This browser</div></div></div><button class="nav restart" onclick="restartLibrary()">'+icon('restart')+'Restart</button><div class="credit">© 2026 Shahryar Zainaee, Ph.D.<br>All rights reserved. &nbsp; v.01.21</div>'
+$('title').textContent=labels[view]||(view<=-4?db.tags[-view-4]:folders[view])
+let kind=$('kind'),old=kind.value;kind.innerHTML='<option value="">All types</option>'+[...new Set(refs().map(r=>r.type))].map(k=>'<option value="'+esc(k)+'">'+esc(types[k]||k)+'</option>').join('');kind.value=old||'';if(kind.selectedIndex<0)kind.selectedIndex=0
+let q=$('query').value.trim().toLowerCase()
+shown=refs().filter(r=>group(view,r)&&(!kind.value||kind.value===r.type)&&[...Object.values(r),...tagNames(r)].join(' ').toLowerCase().includes(q))
+let sorter=[null,(a,b)=>b.year.localeCompare(a.year),(a,b)=>a.year.localeCompare(b.year),(a,b)=>a.title.localeCompare(b.title),(a,b)=>a.author.localeCompare(b.author)][$('sort').selectedIndex];if(sorter)shown.sort(sorter)
+for(let r of sel)if(!shown.includes(r))sel.delete(r)
+$('count').innerHTML=shown.length+' reference'+(shown.length===1?'':'s')
+$('actions').innerHTML=sel.size?'<div class="line action"><small class="fill">'+sel.size+' selected</small><button onclick="startCite(chosen())">Cite</button><button onclick="manage(false,true)">Add to collection</button><button onclick="manage(true,true)">Label</button><button onclick="exportSelection()">Export</button><button class="danger" onclick="deleteSelected()">Delete</button>'+btn('close','Clear selection','sel.clear();render()')+'</div>':''
+$('list').innerHTML=shown.length?'<div class="row head"><input aria-label="Select all" type=checkbox '+(shown.every(r=>sel.has(r))?'checked':'')+' onchange="shown.forEach(r=>this.checked?sel.add(r):sel.delete(r));render()"><span>Reference</span><span>Year</span><span></span><span>Cite</span></div>'+shown.map((r,i)=>'<div class="row '+(sel.has(r)?'selected':'')+'"><input aria-label="Select reference" type=checkbox '+(sel.has(r)?'checked':'')+' onchange="this.checked?sel.add(shown['+i+']):sel.delete(shown['+i+']);render()"><button class="paper" onclick="edit(shown['+i+'])">'+esc(r.title)+'<span class="by">'+esc([names(r).join(', '),r.journal||r.booktitle||r.publisher].filter(Boolean).join('  ·  ')||types[r.type]||r.type)+'</span>'+chips(r)+'</button><span class="year">'+esc(r.year||'—')+'</span>'+btn('star',r.fav?'Remove favorite':'Favorite','star('+i+')',r.fav?'gold':'')+btn('cite','Copy citation','cite([shown['+i+']])')+'</div>').join(''):'<div class="empty">'+icon('books')+'<h2>'+(refs().length?'No matching references':'Start your library')+'</h2>'+(refs().length?'Try a different search or collection.':'Paste citation data or choose a reference file.')+'<button onclick="importBox()">Import references</button></div>'
+}
+function chosen(){return [...sel]}
+function star(i){if(!confirm(shown[i].fav?'Remove this reference from Favorites?':'Add this reference to Favorites?'))return;shown[i].fav=!shown[i].fav;save()}
+for(let k of ['query','kind','sort'])$(k).oninput=()=>{sel.clear();render()}
+function modal(t,body,showClose=true){
+if(typeof box.showModal!=='function'){
+box.showModal=()=>{box.classList.add('fallback');box.setAttribute('open','');box.open=true}
+box.close=()=>{box.removeAttribute('open');box.open=false}
+}
+box.oncancel=null;box.innerHTML='<header><h2 class="fill">'+t+'</h2>'+(showClose?btn('close','Close','box.close()'):'')+'</header>'+body;if(!box.open)box.showModal();box.scrollTop=0}
+
+function names(r){return people(r.author).map(p=>p.last)}
+const fields={title:'Title',author:'Authors',year:'Year',journal:'Journal',booktitle:'Book or conference title',url:'URL',publisher:'Publisher',volume:'Volume',number:'Issue',pages:'Pages',doi:'DOI',key:'BibTeX key',editor:'Editors (Last, First AND Last, First)',edition:'Edition',school:'University or institution',archive:'Repository or database',eid:'Article number',pagination:'Pagination format',titlecase:'Title capitalization',date:'Full publication or presentation date (YYYY-MM-DD or date range)',website:'Website name',conference:'Conference name',location:'Conference location (city, state/country)',description:'Presentation or software type (e.g., Poster presentation, Mobile app)',version:'Software version',publicationnumber:'Dissertation publication number',status:'Thesis publication status (published or unpublished)'}
+function edit(item){
+const r=item||{type:'article',folders:view>=0?[view]:[],tags:view<=-4?[-view-4]:[],added:Date.now()}
+const draft=new Set(r.tags.map(i=>db.tags[i]))
+const labels=db.tags.slice()
+const choiceField=(k,n,choices)=>'<label>'+n+'<select name="'+k+'">'+choices.map(([v,label])=>'<option value="'+esc(v)+'" '+((r[k]||'')===v?'selected':'')+'>'+esc(label)+'</option>').join('')+'</select></label>'
+const formField=([k,n])=>k==='pagination'?choiceField(k,n,[['','Automatic (recommended)'],['pages','Page number or range'],['article','Article number']]):k==='titlecase'?choiceField(k,n,[['','Automatic sentence case'],['keep','Keep entered capitalization']]):k==='author' 
+?'<label>Authors <small style="display:block;font-weight:600">[Last, First] AND [Last, First]</small><textarea name="author" rows="3" spellcheck="false" onblur="this.value=authorDisplay(this.value)" placeholder="[Zainaee, Shahryar] AND [Mahdipour, Ramin] AND [Mahdavi Rashed, Masoud]">'+esc(authorDisplay(r.author))+'</textarea><small>Middle names or initials go after the first name. Use braces for a group author, e.g. {World Health Organization}.</small></label>'
+: '<label>'+n+'<input '+(k==='title'?'required':'')+' name="'+k+'" value="'+esc(r[k]??r.extra?.[k])+'">'+(k==='title'?'<small>Use braces around a name or case-sensitive phrase to preserve its capitalization. Braces do not appear in the citation.</small>':k==='archive'?'<small class="metadataWarning" id="thesisRepositoryHint" role="status" hidden></small>':k==='eid'?'<small>Enter an article identifier here only when it replaces page numbers. The formatter adds “Article” automatically.</small>':'')+'</label>' 
+const keywordPanel='<section class="keyPanel" aria-labelledby="keyHeading"><h3 id="keyHeading">Keyword labels <small aria-live="polite" id="keyCount"></small></h3><div id="chosenLabels"></div><div class="line"><input id="labelText" class="fill" maxlength="100" autocomplete="off" aria-label="Find or create a keyword" placeholder="Find or create a keyword"><button type="button" id="addLabel">Add</button></div><div id="labelOptions" role="group" aria-label="Available keywords"></div><small>Choose any number of labels. Save the reference to apply changes.</small></section>'
+const typesMenu='<label>Type<select name="type">'+[...new Set([...Object.keys(types),r.type])].map(t=>'<option '+(t===r.type?'selected':'')+' value="'+esc(t)+'">'+esc(types[t]||t)+'</option>').join('')+'</select></label>'
+let collectionList=db.folders.length?'<h3>Collections</h3>'+db.folders.map((n,i)=>'<label><input type=checkbox name="collection" value="'+i+'" '+(r.folders.includes(i)?'checked':'')+'> '+esc(n)+'</label>').join(''):''
+modal(item?'Edit reference':'Add reference','<form id="form">'+formField(['title','Title (sentence case; retain proper names and acronyms)'])+keywordPanel+typesMenu+Object.entries(fields).slice(1).map(formField).join('')+collectionList+'<footer>'+(item?'<button type=button class="danger" id="remove">Delete</button>':'')+'<button type="button" onclick="box.close()">Cancel</button><button class="primary">Save reference</button></footer></form>',!item)
+const input=$('labelText'),options=$('labelOptions'),chipsArea=$('chosenLabels'),add=$('addLabel')
+function selectedLabels(){
+$('keyCount').textContent=draft.size+' selected'
+chipsArea.innerHTML=[...draft].map((n,i)=>'<button type="button" data-remove="'+i+'" aria-label="Unselect '+esc(n)+'">'+esc(n)+' ×</button>').join('')
+}
+function showOptions(){
+const q=input.value.trim().toLowerCase()
+let match=labels.findIndex(n=>n.toLowerCase()===q)
+add.disabled=!q||(match!==-1&&draft.has(labels[match]))
+add.textContent=match<0?'Add':draft.has(labels[match])?'Selected':'Select'
+options.innerHTML=labels.map((n,i)=>n.toLowerCase().includes(q)?'<label><input type="checkbox" value="'+i+'" '+(draft.has(n)?'checked':'')+'><span>'+esc(n)+'</span></label>':'').join('')||(q?'<small>Choose Add to create this label.</small>':'')
+selectedLabels()
+}
+options.onchange=e=>{
+let n=labels[Number(e.target.value)]
+if(e.target.checked)draft.add(n);else draft.delete(n)
+if(input.value){input.value='';showOptions()}else selectedLabels()
+}
+chipsArea.onclick=e=>{let button=e.target.closest('button');if(!button)return;draft.delete([...draft][Number(button.dataset.remove)]);showOptions()}
+function addKeyword(){
+let name=input.value.trim()
+if(!name)return
+let existing=labels.find(n=>n.toLowerCase()===name.toLowerCase())
+if(!existing)labels.push(name)
+draft.add(existing||name);input.value='';showOptions();input.focus()
+}
+add.onclick=addKeyword
+input.oninput=showOptions
+input.onkeydown=e=>{if(e.key==='Enter'&&!e.isComposing){e.preventDefault();addKeyword()}}
+showOptions()
+function updateRepositoryHint(){
+ const f=new FormData($('form')),d=Object.fromEntries(f.entries())
+ const hint=$('thesisRepositoryHint'),warning=thesisRepositoryWarning(d)
+ hint.textContent=warning;hint.hidden=!warning
+}
+$('form').addEventListener('input',updateRepositoryHint)
+$('form').addEventListener('change',updateRepositoryHint)
+updateRepositoryHint()
+if(item)$('remove').onclick=()=>{if(confirm('Delete this reference from the entire library?')){db.refs.splice(db.refs.indexOf(r),1);sel.delete(r);box.close();save()}}
+$('form').onsubmit=e=>{
+e.preventDefault()
+let f=new FormData(e.target)
+if(!f.get('title').trim())return
+if(input.value.trim()&&!add.disabled&&confirm('Include “'+input.value.trim()+'” as a keyword before saving?'))addKeyword()
+if(!confirm((item?'Save changes to this reference':'Save this reference')+' with '+draft.size+' keyword label'+(draft.size===1?'':'s')+'?'))return
+r.tags=[...draft].map(n=>{let i=db.tags.indexOf(n);return i>=0?i:db.tags.push(n)-1})
+for(let k of ['type',...Object.keys(fields)])r[k]=k==='author'?authorStorage(f.get(k)):f.get(k).trim()
+r.folders=f.getAll('collection').map(Number)
+if(!r.key)r.key='ref'+Date.now()
+if(!item){db.refs.unshift(r);go(-1)}
+box.close();save()
+}
+}
+function parse(s){
+let out=[],bad=[],re=/@(\w+)\s*([{(])/g,m
+while(m=re.exec(s)){
+let type=m[1].toLowerCase(),i=re.lastIndex,close=m[2]==='('?')':'}',a={},key=''
+function space(){while(i<s.length&&/\s/.test(s[i]))i++}
+function take(pattern){space();let z=pattern.exec(s.slice(i));if(!z)throw Error();i+=z[0].length;return z[0]}
+try{
+if(['comment','string','preamble'].includes(type))throw Error()
+key=take(/^[^\s,{}()]+/);take(/^,/);space()
+while(i<s.length&&s[i]!==close){
+let k=take(/^[\w:-]+/).toLowerCase();take(/^=/);space()
+let start=s[i],v=''
+if(start==='{'||start==='"'){
+i++;let d=0,done=false
+while(i<s.length){let c=s[i++];if(c==='\\'){v+=c+(s[i++]||'');continue}
+if(!d&&c===(start==='{'?'}':'"')){done=true;break}
+if(c==='{')d++;if(c==='}')d--;v+=c}
+if(!done)throw Error()
+}else v=take(/^[^\s,{}()#]+/)
+a[k]=v.trim();space();if(s[i]===','){i++;space()}else if(s[i]!==close)throw Error()
+}
+if(s[i]!==close||!a.title)throw Error()
+re.lastIndex=i+1
+let r={key,type,extra:a,added:Date.now(),folders:[]}
+for(let k of Object.keys(fields))if(k!=='key')r[k]=(a[k]||'').replace(/\\([&%_$#])/g,'$1').replace(/[{}]/g,'').replace(/\s+/g,' ').trim()
+if(/^\{[^{}]+\}$/.test(a.author||''))r.author=a.author
+if(!r.title)throw Error();out.push(r)
+}catch{bad.push(key||type)}
+}
+return {out,bad}}
+const doi=r=>(r.doi||'').trim().replace(/^(?:(?:https?:\/\/)?(?:dx\.)?doi\.org\/|doi:\s*)/i,'').toLowerCase()
+function readRIS(s){
+let out=[],bad=[],tags,last,index=0
+function finish(){
+if(!tags)return
+index++
+const get=(...keys)=>keys.map(k=>tags[k]?.[0]).find(Boolean)||''
+const type=({JOUR:'article',JFULL:'article',EJOUR:'article',BOOK:'book',EBOOK:'book',CHAP:'incollection',ECHAP:'incollection',CONF:'presentation',CPAPER:'inproceedings',ELEC:'webpage',WEB:'webpage',COMP:'software',THES:'thesis',RPRT:'techreport',MGZN:'article',NEWS:'article'})[get('TY').toUpperCase()]||'misc'
+let title=get('TI','T1','CT')||(type==='book'?get('BT'):'')
+if(!title){bad.push('RIS entry '+index+' missing title');tags=null;return}
+let author=(tags.AU||tags.A1||[]).join(' and '),year=get('PY','Y1','DA','Y2').match(/\d{4}/)?.[0]||'',start=get('SP'),end=get('EP'),url=get('UR','L1')
+let r={type,title,author,year,journal:get('JF','JO','J1','JA','J2')||(type==='article'?get('T2','BT'):''),booktitle:['incollection','inproceedings'].includes(type)?get('T2','BT'):'',publisher:get('PB'),volume:get('VL'),number:get('IS'),pages:start&&end&&end!==start&&!/[-–]/.test(start)?start+'--'+end:start||end,doi:get('DO')||(/doi\.org\//i.test(url)?url:''),url,added:Date.now(),folders:[],extra:{abstract:get('AB','N2'),keywords:(tags.KW||[]).join(', '),editor:(tags.A2||tags.ED||[]).join(' and '),address:get('CY','PP'),[type==='article'?'issn':'isbn']:get('SN')}}
+r.editor=r.extra.editor||'';r.edition=get('ET');r.date=get('DA','Y1','PY');r.website=type==='webpage'?get('T2','JF','PB'):'';r.conference=type==='presentation'?get('T2','BT','C3'):'';r.location=get('CY','PP');r.description=get('M3');r.version=type==='software'?get('ET','VL'):'';r.archive=get('DB');r.publicationnumber=get('M1');if(type==='thesis'){r.school=get('PB');if(/doctor|ph\.?d\.?/i.test(r.description))r.type='phdthesis'};r.doi=doi(r)
+r.key=(names(r)[0]?.replace(/[^a-z0-9]/gi,'')||'ref')+(year||index)
+if(type==='article'||type==='inproceedings')r.eid=get('C7');normalizeImportedRecord(r);out.push(r);tags=null
+}
+for(let line of s.split(/\r\n?|\n/)){
+let m=line.match(/^\s*([A-Z][A-Z0-9])\s*-\s*(.*)$/)
+if(!m){if(tags&&last&&line.trim())tags[last][tags[last].length-1]+=' '+line.trim();continue}
+let [,tag,v]=m
+if(tag==='TY'){finish();tags={}}
+if(tag==='ER'){finish();continue}
+if(tags){(tags[tag]??=[]).push(v.trim());last=tag}
+}
+finish();return {out,bad}
+}
+function detect(input){
+let s=input.replace(/^\uFEFF/,'').replace(/\r\n?/g,'\n').trim(),out=[],bad=[],format='Unknown'
+const done=()=>({out,bad,format}),year=v=>String(v||'').match(/\d{4}/)?.[0]||''
+const clean=x=>String(x??'').replace(/\s+/g,' ').trim()
+function push(a,i){
+if(!clean(a.title)){bad.push('Missing title in record '+(i+1));return}
+let r={type:a.type||'misc',folders:[],added:Date.now(),extra:{}}
+for(let k in fields)r[k]=clean(a[k])
+r.date=r.date||(/\d{4}[-/]/.test(r.year)?r.year:'');r.year=year(r.year||r.date);r.doi=doi(r)
+r.key=r.key.replace(/[^\w.:-]/g,'')||((names(r)[0]||'ref').replace(/[^a-z0-9]/gi,'')||'ref')+(r.year||i+1)
+for(let k of ['abstract','keywords','isbn','issn','pmid','editor','address'])if(a[k])r.extra[k]=clean(a[k])
+normalizeImportedRecord(r);out.push(r)
+}
+function type(t){
+t=clean(t).toLowerCase()
+return /web.?page|web.?site|online resource|^online$|^electronic source$|^internet document$/.test(t)?'webpage':/software|computer program|computer software|mobile app|^app$/.test(t)?'software':/presentation|poster|^speech$/.test(t)?'presentation':/chapter|book section|incollection|inbook/.test(t)?'incollection':/conference|proceeding/.test(t)?'inproceedings':/article|journal|review|periodical/.test(t)?'article':/book/.test(t)?'book':/dissertation|doctoral|phd/.test(t)?'phdthesis':/thesis/.test(t)?'thesis':/report/.test(t)?'techreport':'misc'
+}
+try{
+if(!s)return done()
+if(/^[{[]/.test(s)){
+let data=JSON.parse(s)
+if(['OhCite!','Folio'].includes(data.format))return {format:'OhCite!',out:[],bad:['Use Open library to restore this backup']}
+format='CSL JSON'
+let arr=Array.isArray(data)?data:data.items||[data]
+arr.forEach((a,i)=>{
+let t=type(a.type),source=a['container-title']
+push({type:t,title:a.title,edition:a.edition,editor:(a.editor||[]).map(n=>n.literal||[n.family,n.given].filter(Boolean).join(', ')).join(' and '),author:(a.author||[]).map(n=>n.literal?'{'+n.literal+'}':[n.family,n.given].filter(Boolean).join(', ')).join(' and '),journal:t==='article'?source:'',booktitle:t==='article'?'':source,year:a.issued?.['date-parts']?.[0]?.[0]||a.issued?.literal||a.issued?.raw,date:(a.issued?.['date-parts']?.[0]||[]).map((v,i)=>i?String(v).padStart(2,'0'):v).join('-')||a.issued?.literal||a.issued?.raw,website:t==='webpage'?source:'',conference:a['event-title']||a.event,location:a['event-place']||a['publisher-place'],description:a.genre,version:a.version,school:a.publisher,archive:a.archive,publicationnumber:a.number,volume:a.volume,number:a.issue,pages:a.page,eid:a['article-number']||a.articleNumber||a.eid||a['elocation-id']||a.elocationid,publisher:a.publisher,doi:a.DOI,url:a.URL,key:a.id,abstract:a.abstract,keywords:a.keyword,isbn:a.ISBN,issn:a.ISSN},i)})
+}else if(s.startsWith('<')){
+if(/<!ENTITY/i.test(s))throw Error()
+let xml=new DOMParser().parseFromString(s,'application/xml')
+if(xml.querySelector('parsererror'))throw Error()
+let all=(el,k)=>Array.from(el.getElementsByTagNameNS('*',k)),get=(el,...keys)=>keys.map(k=>clean(all(el,k)[0]?.textContent)).find(Boolean)||'',join=(el,k)=>all(el,k).map(e=>clean(e.textContent)).join(' and ')
+let records=all(xml,'record')
+if(records.length){
+format='EndNote XML'
+records.forEach((a,i)=>{
+let t=type(all(a,'ref-type')[0]?.getAttribute('name')||get(a,'ref-type')),source=get(a,'secondary-title','full-title','abbr-1')
+push({type:t,title:get(a,'title'),author:join(a,'author'),year:get(a,'year','pub-dates'),journal:t==='article'?source:'',booktitle:t==='article'?'':source,pages:get(a,'pages'),eid:get(a,'article-number','electronic-location-id','elocation-id'),volume:get(a,'volume'),number:get(a,'number'),publisher:get(a,'publisher'),editor:join(a,'secondary-author'),edition:get(a,'edition'),date:get(a,'pub-dates','date'),website:t==='webpage'?source:'',conference:t==='presentation'?source:'',location:get(a,'pub-location'),description:get(a,'type-of-work'),version:get(a,'edition'),school:get(a,'publisher'),archive:get(a,'remote-database-name'),publicationnumber:get(a,'accession-num'),doi:get(a,'electronic-resource-num','doi'),url:get(a,'url'),abstract:get(a,'abstract'),keywords:join(a,'keyword'),isbn:get(a,'isbn')},i)})
+}else if(all(xml,'PubmedArticle').length){
+format='PubMed XML'
+all(xml,'PubmedArticle').forEach((a,i)=>{let art=all(a,'Article')[0]||a,j=all(art,'Journal')[0]||art
+push({type:'article',title:get(art,'ArticleTitle'),author:all(art,'Author').map(n=>get(n,'CollectiveName')||[get(n,'LastName'),get(n,'ForeName','Initials')].filter(Boolean).join(', ')).join(' and '),journal:get(j,'Title'),year:get(j,'Year','MedlineDate')||get(art,'Year'),pages:get(art,'MedlinePgn'),eid:all(art,'ELocationID').find(n=>/^(?:article|elocation|article-number)$/i.test(n.getAttribute('EIdType')||''))?.textContent,volume:get(j,'Volume'),number:get(j,'Issue'),doi:all(a,'ArticleId').find(n=>n.getAttribute('IdType')==='doi')?.textContent,pmid:get(a,'PMID'),abstract:get(art,'Abstract')},i)})
+}else if(all(xml,'Source').length){
+format='Word XML'
+all(xml,'Source').forEach((a,i)=>push({type:type(get(a,'SourceType')),title:get(a,'Title'),author:all(a,'Person').map(n=>[get(n,'Last'),[get(n,'First'),get(n,'Middle')].filter(Boolean).join(' ')].filter(Boolean).join(', ')).join(' and ')||get(a,'Corporate'),journal:get(a,'JournalName'),booktitle:get(a,'BookTitle'),year:get(a,'Year'),volume:get(a,'Volume'),number:get(a,'Issue'),pages:get(a,'Pages'),eid:get(a,'ArticleNumber','ELocationID'),doi:get(a,'DOI'),publisher:get(a,'Publisher'),url:get(a,'URL'),key:get(a,'Tag')},i))
+}else bad.push('Unsupported XML structure')
+}else if(/^TY\s*-\s*\w+/m.test(s))return {...readRIS(s),format:'RIS'}
+else if(/^PMID\s*-/m.test(s)){
+format='PubMed / MEDLINE'
+s.split(/\n(?=PMID\s*-)/).forEach((block,i)=>{
+let a={},k
+for(let line of block.split('\n')){
+let m=line.match(/^([A-Z0-9]{2,5})\s*-\s*(.*)$/)
+if(m){k=m[1];(a[k]??=[]).push(m[2])}else if(k&&line.trim())a[k][a[k].length-1]+=' '+line.trim()
+}
+let d=[...(a.LID||[]),...(a.AID||[])].find(x=>/\[doi\]|^10\./i.test(x))
+push({type:'article',title:a.TI?.[0],author:(a.FAU||a.AU||[]).join(' and '),year:a.DP?.[0],journal:a.JT?.[0]||a.TA?.[0],volume:a.VI?.[0],number:a.IP?.[0],pages:a.PG?.[0],doi:d?.replace(/\s*\[doi\]/i,''),pmid:a.PMID?.[0],abstract:a.AB?.[0],keywords:a.OT?.join(', ')},i)})
+}else if(/^%[0AT]\s/m.test(s)){
+format='EndNote / Refer'
+s.split(/\n(?=%0\s)|\n\s*\n/).filter(Boolean).forEach((block,i)=>{
+let a={};for(let m of block.matchAll(/^%(\S)\s+(.+)$/gm))(a[m[1]]??=[]).push(m[2])
+push({type:type(a[0]|| (a.J?'journal':'')),title:a.T,author:a.A?.join(' and '),year:a.D,journal:a.J,booktitle:a.B,volume:a.V,number:a.N,pages:a.P,publisher:a.I,editor:a.E?.join(' and '),edition:a['7'],date:a['8']||a.D,website:a.B,conference:a.B,location:a.C,description:a['9'],version:a['7'],school:a.I,archive:a.W,publicationnumber:a.M,doi:a.R,url:a.U,abstract:a.X,keywords:a.K?.join(', ')},i)})
+}else if(/@\w+\s*[{(]/.test(s)){
+let p=parse(s);for(let r of p.out){r.school||=r.extra.institution||'';r.journal||=r.extra.journaltitle||'';r.year||=year(r.extra.date);r.number||=r.extra.issue||'';r.date||=r.extra.eventdate||r.extra.date||'';r.website||=r.extra.organization||'';r.conference||=r.extra.eventtitle||'';r.location||=r.extra.venue||r.extra.location||r.extra.address||'';r.description||=r.extra.type||'';r.version||=r.extra.version||'';r.archive||=r.extra.archive||'';r.publicationnumber||=r.extra.publicationnumber||'';if(r.type==='inbook')r.type='incollection';else if(r.type==='mastersthesis')r.type='thesis';else if(r.type==='online'||r.type==='www'||r.type==='electronic')r.type='webpage';else if(r.type==='conference')r.type='inproceedings';else if(r.type==='unpublished'&&r.conference)r.type='presentation';else if(r.type==='misc'&&r.version)r.type='software';r.eid||=r.extra['article-number']||r.extra.article_number||r.extra.articlenumber||r.extra['elocation-id']||r.extra.elocationid||'';normalizeImportedRecord(r)}
+return {...p,format:'BibTeX / BibLaTeX'}
+}else{
+let first=s.split('\n')[0],sep=first.includes('\t')?'\t':first.split(';').length>first.split(',').length?';':','
+format=sep==='\t'?'TSV':'CSV'
+let table=[],row=[],cell='',quoted=false
+for(let i=0;i<=s.length;i++){let c=s[i]??'\n'
+if(c==='"'){if(quoted&&s[i+1]==='"'){cell+='"';i++}else quoted=!quoted}
+else if(!quoted&&(c===sep||c==='\n')){row.push(cell.trim());cell='';if(c==='\n'){if(row.some(Boolean))table.push(row);row=[]}}
+else cell+=c}
+if(quoted)throw Error()
+let headers=table.shift().map(h=>h.toLowerCase().replace(/[^a-z0-9]/g,''))
+if(!headers.some(h=>['title','articletitle','documenttitle'].includes(h)))throw Error()
+table.forEach((a,i)=>{
+let g=(...ks)=>ks.map(k=>a[headers.indexOf(k)]).find(Boolean)||''
+let authors=g('author','authors','authorfullnames').replace(/\s*;\s*/g,' and ')
+if(headers.includes('pmid')&&!authors.includes(' and '))authors=authors.split(/,\s*/).map(n=>n.replace(/^(.+) ([A-Z]{1,5})$/,'$1, $2')).join(' and ')
+let j=g('journal','journaltitle','publicationtitle','sourcetitle','source','journalbook','containertitle')
+push({type:type(g('itemtype','type','documenttype','referencetype')||(j?'journal':'')),title:g('title','articletitle','documenttitle'),author:authors,journal:j,year:g('year','publicationyear','date','yearofpublication'),volume:g('volume'),number:g('number','issue'),pages:g('pages','pagerange')||[g('pagestart'),g('pageend')].filter(Boolean).join('--'),eid:g('articlenumber','eid','elocator','elocationid'),doi:g('doi'),url:g('url','link'),publisher:g('publisher'),booktitle:g('booktitle','containertitle'),editor:g('editor','editors'),edition:g('edition'),date:g('date','publicationdate'),website:g('website','websitename'),conference:g('conference','conferencename'),location:g('location','conferenceplace'),description:g('description','genre'),version:g('version'),school:g('institution','university'),archive:g('archive','repository','database'),publicationnumber:g('publicationnumber'),pmid:g('pmid'),abstract:g('abstract','abstractnote'),keywords:g('keywords','authorkeywords')},i)})
+}
+}catch{bad.push('Could not read '+(format==='Unknown'?'this format':format)+'. Check the export format.')}
+return done()
+}
+
+function importBox(){
+modal('Import references','<p class="hint">Paste or upload citation data. OhCite! detects the format automatically.</p><details class="hint"><summary>Supported formats</summary>BibTeX, BibLaTeX, RIS, EndNote XML and tagged text, Refer, PubMed NBIB, MEDLINE, PubMed XML, Word bibliography XML, CSL JSON, CSV and TSV. For a saved library, choose Open library. Export proprietary libraries such as .enl to XML or RIS first.</details><p></p><label class="pick" for="file">'+icon('up')+'Choose files or drop them here</label><input hidden id="file" type=file multiple accept=".bib,.bibtex,.biblatex,.ris,.txt,.nbib,.medline,.enw,.end,.refer,.ref,.xml,.json,.csv,.tsv,.ciw,.pubmed,.csl"><label>Or paste citation data<textarea rows=5 id="bib" placeholder="Paste your reference data here" spellcheck="false"></textarea></label><div id="report" aria-live="polite" class="hint"></div><div id="records"></div><footer><button id="manual">Enter manually</button><button class="primary" id="commit" disabled>Import</button></footer>')
+let input=$('bib'),submit=$('commit'),records=$('records'),report=$('report'),serial=0
+$('manual').onclick=()=>edit()
+async function files(fs){
+if(!fs.length)return
+let t=++serial
+submit.disabled=true;records.innerHTML='';report.textContent='Reading files…'
+try{let chunks=await Promise.all([...fs].map(f=>f.text()));if(t!==serial)return;input.value=chunks.join('\n');review(chunks)}catch{report.textContent='Could not open the file. Try pasting the text.'}
+}
+$('file').onchange=e=>{files(e.target.files);e.target.value=''}
+box.ondragover=e=>e.preventDefault()
+box.ondrop=e=>{if(!document.getElementById('bib')||!e.dataTransfer.files.length)return;e.preventDefault();files(e.dataTransfer.files)}
+input.oninput=()=>{serial++;review([input.value])}
+function review(chunks){
+let rows=[],bad=[],formats=new Set(),dupes=0,keys=new Set(db.refs.map(r=>r.key)),ids=new Set(),all=new Set(),noDOI=new Set()
+function match(r){
+let id=doi(r),finger=[r.title,authorStorage(r.author),r.year].join('|').toLowerCase().replace(/\s+/g,' ')
+let duplicate=id?ids.has(id)||noDOI.has(finger):all.has(finger)
+if(id)ids.add(id);else noDOI.add(finger)
+all.add(finger);return duplicate
+}
+db.refs.forEach(match)
+for(let [i,s] of chunks.entries()){
+let p=detect(s)
+if(p.out.length)formats.add(p.format)
+if(!p.out.length&&!p.bad.length&&s.trim())bad.push('Unrecognized input'+(chunks.length>1?' in file '+(i+1):''))
+bad.push(...p.bad)
+for(let r of p.out){
+if(match(r)){dupes++;continue}
+let base=r.key,n=2;while(keys.has(r.key))r.key=base+'_'+n++;keys.add(r.key)
+if(view>=0)r.folders=[view]
+rows.push(r)
+}}
+report.textContent=[...formats,rows.length+' new',dupes?dupes+' duplicate'+(dupes===1?'':'s')+' skipped':'',bad.length?bad.length+' skipped ('+bad.slice(0,3).join(', ')+')':''].filter(Boolean).join(' · ')
+records.innerHTML=rows.map((r,i)=>'<label style="display:flex;align-items:baseline;gap:10px;overflow-wrap:anywhere"><input type="checkbox" checked value="'+i+'" style="flex:none"><span>'+esc(r.title)+'<br><small>'+esc([r.author||'Missing author',r.year||'Missing year',r.journal||r.booktitle||r.publisher,r.doi].filter(Boolean).join(' · '))+'</small></span></label>').join('')
+let selected=()=>Array.from(records.querySelectorAll('input:checked'),el=>rows[el.value])
+function update(){let n=selected().length;submit.disabled=!n;submit.textContent=n?'Import '+n:'Import'}
+records.onchange=update;update()
+submit.onclick=()=>{let chosen=selected();if(!chosen.length||!confirm('Import '+chosen.length+' reference'+(chosen.length===1?'':'s')+' and add any included keywords to your library?'))return;for(let r of chosen){attachKeywords(db,r);if(view<=-4&&!r.tags.includes(-view-4))r.tags.push(-view-4)}db.refs=chosen.concat(db.refs);box.close();go(view>=0||view<=-4?view:-1);save();toast(chosen.length+' imported')}
+}}
+
+
+
+
+
+function authorDisplay(raw){
+return people(raw).map(p=>p.group?'{'+p.last+'}':'['+p.full+']').join(' AND ')
+}
+function authorStorage(raw){
+return people(raw).map(p=>p.group?'{'+p.last+'}':p.full).join(' and ')
+}
+function people(raw){
+raw=String(raw||'').replace(/[\[\]]/g,'').replace(/\s+/g,' ').trim()
+
+const parts=raw.split(/\s+and\s+(?![^{}]*\})/i).map(v=>v.trim()).filter(Boolean)
+return parts.map(v=>{
+if(v.startsWith('{')&&v.endsWith('}')||(!v.includes(',')&&/\b(Institute|Association|Organization|Society|University|Department|Agency|Council|Group|Committee|Foundation|Centers|Academy)\b/i.test(v))){
+let last=v.replace(/[{}]/g,'');return {last,full:last,ref:last,ed:last,init:'',group:true}}
+let p=v.split(',').map(x=>x.trim()),last=p[0],given=p[1]||'',suffix=''
+if(p.length===1){let words=v.split(/\s+/);if(words.length>1&&/^[A-Z]{1,3}\.?$/.test(words[words.length-1])){given=words.pop();last=words.join(' ')}else{last=words.pop();given=words.join(' ')}}
+if(p.length>2){let rev=/^(jr\.?|sr\.?|II|III|IV)$/i.test(p[1]);suffix=', '+p[rev?1:2];given=p[rev?2:1]}
+let init=given.split(/[.\s]+/).filter(Boolean).map(w=>w.split('-').filter(Boolean).map(x=>(/^[A-Z]{2,3}$/.test(x)?[...x]:[x[0]]).map(c=>c.toUpperCase()+'.').join(' ')).join('-')).join(' ')
+return {last,init,full:p.length>1?p.join(', '):last+(given?', '+given:''),ref:last+(init?', '+init:'')+suffix,ed:(init?init+' ':'')+last+suffix}
+})
+}
+const listNames=(a,and='&',serial=true)=>a.length<2?a.join(''):a.slice(0,-1).join(', ')+(a.length>2||serial?', ':' ')+and+' '+a[a.length-1]
+const authorList=a=>a.length>20?a.slice(0,19).join(', ')+', . . . '+a[a.length-1]:listNames(a)
+const end=s=>!s||/[.?!]$/.test(s)?s:s+'.'
+const ital=s=>s?'<i style="font-style:italic">'+esc(s)+'</i>':''
+const plain=s=>s.replace(/<[^>]*>/g,'').replace(/&quot;/g,'"').replace(/&#39;/g,"'").replace(/&gt;/g,'>').replace(/&lt;/g,'<').replace(/&amp;/g,'&')
+// References use sentence case. Preserve visibly case-sensitive tokens,
+// known proper names, and user/BibTeX-protected text in braces.
+const titleMinor=new Set('a an and as at but by for in nor of on or per so the to up via yet with from into between under over through about among upon without within'.split(' '))
+const properTitlePhrases=[
+ 'Parkinson','Alzheimer','Huntington','Tourette','Broca','Wernicke','Down','Guillain','Barré','Duchenne','Charcot','Lou Gehrig','Bell','Hodgkin','Crohn','Hashimoto','Sjogren','Sjögren','Lewy','Lhermitte','Babinski','Meige','Eustachian','Stroop','Likert','Pearson','Spearman','Bonferroni','Tukey','Schwarz','Student\'s t','Cochrane','PubMed','Medline','Google Scholar','Microsoft Word','OhioLINK','OpenAI','United States of America','United States','United Kingdom','North Dakota','South Dakota','Bowling Green State University','University of North Dakota','World Health Organization','American Speech-Language-Hearing Association','New York','North America','South America','European Union','Middle East','Latin America','English','French','Spanish','German','Italian','Portuguese','Persian','Arabic','Chinese','Japanese','Korean','Greek','Hindi','Russian','American','Canadian','British','Australian','European','Asian','African','January','February','March','April','May','June','July','August','September','October','November','December'
+]
+const protectedPhrasePattern=new RegExp('(?<![\\p{L}\\p{N}])(?:'+properTitlePhrases.map(x=>x.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')).sort((a,b)=>b.length-a.length).join('|')+')(?![\\p{L}\\p{N}])','gu')
+function sentence(raw,options={}){
+ let value=String(raw??'').trim(),original=String(options.original||'').trim()
+ // Retain the case of BibTeX protected names when the original corresponds to
+ // the current title; do not use stale imported text after the user edits it.
+ const unbrace=x=>x.replace(/[{}]/g,'').replace(/\s+/g,' ').trim()
+ if(original.includes('{')&&unbrace(original)===unbrace(value)&&!value.includes('{'))value=original
+ let protectedSpans=[],s=''
+ const re=/\{([^{}]+)\}/g
+ let last=0,m
+ while((m=re.exec(value))){
+  s+=value.slice(last,m.index).replace(/[{}]/g,'')
+  let start=s.length;s+=m[1];protectedSpans.push([start,s.length]);last=re.lastIndex
+ }
+ s+=value.slice(last).replace(/[{}]/g,'')
+ if(options.keep)return s
+ for(const hit of s.matchAll(protectedPhrasePattern))protectedSpans.push([hit.index,hit.index+hit[0].length])
+ const protectedAt=i=>protectedSpans.some(([a,b])=>i>=a&&i<b)
+ const wordRe=/[\p{L}\p{N}]+(?:['’][\p{L}\p{N}]+)*/gu
+ const tokens=[...s.matchAll(wordRe)]
+ const acronym=w=>/^(?=.*\p{Lu})[\p{Lu}\p{N}]{2,}$/u.test(w)
+ const mixed=w=>/[\p{Ll}]/u.test(w)&&/\p{Lu}/u.test(w.slice(1))
+ const ordinary=t=>!protectedAt(t.index)&&!acronym(t[0])&&!mixed(t[0])&&!titleMinor.has(t[0].toLowerCase())&&/^\p{L}{2}/u.test(t[0])
+ let candidates=tokens.filter(ordinary),caps=candidates.filter(t=>/^\p{Lu}/u.test(t[0])).length
+ // Auto-convert unmistakable headline/title case. Otherwise preserve existing
+ // capitalization, including names that are not in our small vocabulary.
+ const convert=caps>=2&&caps/candidates.length>=0.72
+ s=s.replace(wordRe,(w,i)=>{
+  if(protectedAt(i)||acronym(w)||mixed(w))return w
+  let before=s.slice(0,i),boundary=!/[\p{L}\p{N}]/u.test(before)||/[:?!]\s*$|[–—]\s+$/.test(before)
+  if(boundary)return w[0].toUpperCase()+(convert?w.slice(1).toLowerCase():w.slice(1))
+  return convert?w.toLowerCase():w
+ })
+ return s.replace(/\b(\d{1,3})\s*-\s*(\d{1,3})(?=\s+(?:years?|months?|weeks?|days?|hours?)\b)/gi,'$1–$2')
+}
+const referenceTitle=r=>sentence(r.title,{keep:r.titlecase==='keep'||sourceType(r)==='software',original:r.extra?.title})
+// Full titles and common indexed abbreviations verified for these journals.
+// A full-title alias is safer than deleting every colon-delimited subtitle.
+const journalNames=[
+ ['Journal of Applied Physiology','J Appl Physiol'],
+ ['Journal of Neurophysiology','J Neurophysiol'],
+ ['Dysphagia'],
+ ['Frontiers in Neurology','Front Neurol'],
+ ['Frontiers in Psychology','Front Psychol'],
+ ['Perceptual and Motor Skills','Percept Mot Skills'],
+ ['Behavioural Brain Research','Behav Brain Res'],
+ ['Physiological Reviews','Physiol Rev'],
+ ['PLOS ONE','PLoS One','PloS One'],
+ ['Cognitive Research: Principles and Implications','Cogn Res Princ Implic'],
+ ['European Journal of Neurology','Eur J Neurol'],
+ ['Proceedings of the National Academy of Sciences of the United States of America','Proc Natl Acad Sci U S A'],
+ ['Psychological Research','Psychol Res'],
+ ['Critical Reviews in Oral Biology & Medicine','Critical Reviews in Oral Biology and Medicine','Crit Rev Oral Biol Med'],
+ ['Scientific Reports','Sci Rep'],
+ ['The Clinical Neuropsychologist','Clin Neuropsychol'],
+ ['Journal of Parkinson’s Disease',"Journal of Parkinson's Disease",'J Parkinsons Dis'],
+ ['GeroScience','Geroscience'],
+ ['Parkinsonism & Related Disorders','Parkinsonism and Related Disorders','Parkinsonism Relat Disord'],
+ ['BMC Ear, Nose and Throat Disorders','BMC Ear, Nose, and Throat Disorders','BMC Ear Nose Throat Disord'],
+ ['Journal of Speech, Language, and Hearing Research','J Speech Lang Hear Res','JSLHR'],
+ ['American Journal of Speech-Language Pathology','Am J Speech Lang Pathol','AJSLP'],
+ ['International Journal of Human–Computer Interaction','International Journal of Human-Computer Interaction','Int J Hum Comput Interact'],
+ ['Human Factors','Hum Factors'],
+ ['The Neuroscientist','Neuroscientist'],
+]
+const journalKey=value=>String(value||'').toLowerCase().replace(/&/g,' and ').replace(/['’]/g,'').replace(/[^\p{L}\p{N}]+/gu,' ').trim()
+const journalAliases=new Map(journalNames.flatMap(([title,...aliases])=>[title,...aliases].map(alias=>[journalKey(alias),title])))
+function stripJournalIndexSuffix(raw){
+ let t=String(raw||'').trim()
+ // Known NLM descriptors are catalog boilerplate, unlike true subtitles
+ // such as Cognitive Research: Principles and Implications.
+ t=t.replace(/\s*:\s*(?:an?\s+)?(?:official\s+)?(?:publication|journal|organ)\s+of\s+(?:the\s+)?[^:]+$/i,'')
+ t=t.replace(/\s*:\s*a\s+review\s+journal\s+bringing\s+neurobiology,?\s+neurology\s+and\s+psychiatry\s*$/i,'')
+ const m=t.match(/^(.*?)\s*:\s*([A-Z]{2,12})$/i)
+ if(m){
+  let words=m[1].match(/[\p{L}\p{N}]+/gu)||[]
+  let initial=words.filter(w=>!titleMinor.has(w.toLowerCase())).map(w=>w[0]).join('').toLowerCase()
+  if(m[2].toLowerCase()===initial||journalAliases.get(journalKey(m[2]))===journalAliases.get(journalKey(m[1]))&&journalAliases.has(journalKey(m[1])))t=m[1].trim()
+ }
+ return t
+}
+const titleCase=s=>s.replace(/[\p{L}\p{N}]+/gu,(w,i)=>i&&/^(a|an|and|as|at|but|by|for|in|of|on|or|the|to|up)$/i.test(w)&&!/:\s*$/.test(s.slice(0,i))?w.toLowerCase():w[0].toUpperCase()+w.slice(1))
+// NLM/PubMed uses trailing location and/or year qualifiers to distinguish
+// serials in its catalog. They are not part of the title used in an APA reference.
+// Remove recognizable qualifiers, not arbitrary parenthetical title words.
+function cleanJournalTitle(raw){
+ let t=String(raw||'').trim(),m
+ const locations=new Set('alabama|alaska|arizona|arkansas|california|colorado|connecticut|delaware|florida|georgia|hawaii|idaho|illinois|indiana|iowa|kansas|kentucky|louisiana|maine|maryland|massachusetts|michigan|minnesota|mississippi|missouri|montana|nebraska|nevada|new hampshire|new jersey|new mexico|new york|north carolina|north dakota|ohio|oklahoma|oregon|pennsylvania|rhode island|south carolina|south dakota|tennessee|texas|utah|vermont|virginia|washington|west virginia|wisconsin|wyoming|district of columbia|ala|ariz|ark|calif|colo|conn|del|fla|ga|ill|ind|kan|ky|la|me|md|mass|mich|minn|miss|mo|mont|neb|nev|nh|nj|nm|ny|nc|nd|okla|ore|pa|ri|sc|sd|tenn|tex|vt|va|wash|wva|wis|wyo|dc|al|ak|az|ar|ca|co|ct|de|fl|hi|id|il|ia|ks|ma|mi|mn|ms|mt|ne|nv|oh|ok|or|tn|tx|ut|wa|wv|wi|usa|us|united states|england|scotland|wales|northern ireland|united kingdom|uk|great britain|canada|ontario|quebec|alberta|british columbia|bc|ont|australia|new south wales|nsw|victoria|queensland|western australia|wa|new zealand|nz|germany|france|switzerland|netherlands|the netherlands|belgium|austria|italy|spain|portugal|sweden|norway|denmark|finland|ireland|japan|china|hong kong|taiwan|south korea|korea|india|singapore|brazil|mexico|south africa|israel|greece|poland|czech republic|turkey|iran|pakistan|argentina|chile|russia'.split('|'))
+ const cities=new Set('baltimore|bethesda|boston|chicago|philadelphia|new york|washington|los angeles|san francisco|san diego|st louis|saint louis|seattle|london|oxford|cambridge|edinburgh|manchester|basel|zurich|geneva|berlin|munich|paris|rome|milan|amsterdam|rotterdam|tokyo|osaka|kyoto|beijing|shanghai|seoul|toronto|montreal|ottawa|vancouver|sydney|melbourne|brisbane|perth|auckland|wellington|singapore|hong kong|stockholm|copenhagen|helsinki|oslo|vienna|brussels|madrid|barcelona'.split('|'))
+ const norm=v=>v.toLowerCase().replace(/\./g,'').replace(/\s+/g,' ').trim()
+ const year=/^(?:18|19|20)\d{2}(?:\s*[-–—]\s*(?:(?:18|19|20)\d{2})?)?$/
+ while((m=t.match(/\s+\(([^()]*)\)\s*$/))){
+  const q=m[1].trim(),colon=q.lastIndexOf(':'),place=colon>=0?q.slice(0,colon).trim():q
+  const parts=place.split(',').map(norm),n=norm(place)
+  const geographic=parts.length>1?locations.has(parts[parts.length-1]):cities.has(n)||locations.has(n)
+  const date=year.test(q)||colon>=0&&(geographic||parts.length>1)&&year.test(q.slice(colon+1).trim())
+  if(!geographic&&!date)break
+  t=t.slice(0,m.index).trimEnd()
+ }
+ // Use exact known names after stripping catalog boilerplate.
+ t=stripJournalIndexSuffix(t)
+ let canonical=journalAliases.get(journalKey(t))
+ if(canonical)return canonical
+ // Title-case the surviving words while retaining acronyms and stylized names.
+ const minor=/^(a|an|and|as|at|but|by|for|in|nor|of|on|or|per|so|the|to|up|via|yet)$/i
+ return t.replace(/[\p{L}\p{N}]+(?:['’][\p{L}\p{N}]+)*/gu,(w,i)=>{
+  if(i&&minor.test(w)&&! /[:!?]\s*$/.test(t.slice(0,i)))return w.toLowerCase()
+  if(/^\p{Ll}.*\p{Lu}/u.test(w))return w
+  return w[0].toUpperCase()+w.slice(1)
+ })
+}
+function editionOf(s){
+let v=String(s||'').trim().replace(/\s*(ed\.?|edition)$/i,'')
+if(!v||/^1(st)?$/i.test(v))return ''
+if(/^\d+$/.test(v))v+=/1[123]$/.test(v)?'th':({1:'st',2:'nd',3:'rd'}[v[v.length-1]]||'th')
+return v+' ed.'
+}
+function sourceType(r){
+ const t=String(r.type||'misc').toLowerCase()
+ if(['online','web','www','electronic'].includes(t))return 'webpage'
+ if(['app','computerprogram','computer_software'].includes(t))return 'software'
+ if(['conference','poster','speech'].includes(t))return r.journal||r.booktitle&&!r.conference&&t==='conference'?'inproceedings':'presentation'
+ if(t==='inproceedings'&&!r.journal&&(!r.booktitle&&!r.publisher||/poster|presentation/i.test(r.description||'')))return 'presentation'
+ if(t==='mastersthesis')return 'thesis'
+ if(t==='thesis'&&/doctor|ph\.?d\.?/i.test(r.description||r.extra?.type||''))return 'phdthesis'
+ if(t==='inbook')return 'incollection'
+ if(t==='misc'&&(r.version||r.extra?.version))return 'software'
+ if(t==='misc'&&(r.website||r.extra?.website))return 'webpage'
+ if(t==='misc'&&(r.conference||r.extra?.eventtitle))return 'presentation'
+ return t
+}
+const months=['January','February','March','April','May','June','July','August','September','October','November','December']
+function dateParts(v){
+ let m=String(v||'').trim().match(/^(\d{4})[-/](\d{1,2})(?:[-/](\d{1,2}))?/)
+ if(!m||+m[2]<1||+m[2]>12||m[3]&&(+m[3]<1||+m[3]>31))return null
+ return {y:m[1],m:+m[2],d:m[3]?+m[3]:0}
+}
+function dateOrder(r){let a=['webpage','presentation'].includes(sourceType(r))?dateParts(r.date||r.extra?.date||''):null;return a?String(a.m).padStart(2,'0')+String(a.d).padStart(2,'0'):''}
+function apaDate(r,year,type){
+ if(!['webpage','presentation'].includes(type)||year.startsWith('n.d.'))return year
+ let raw=String(r.date||r.extra?.eventdate||r.extra?.date||'').trim()
+ let pieces=raw.split(/\s+[–—]\s+|\s+to\s+|\/(?=\d{4}[-/])/i),a=dateParts(pieces[0]),b=dateParts(pieces[1])
+ if(a){
+  let first=months[a.m-1]+(a.d?' '+a.d:'')
+  if(!b)return year+', '+first
+  let last=a.y===b.y&&a.m===b.m&&a.d&&b.d?String(b.d):months[b.m-1]+(b.d?' '+b.d:'')+(a.y!==b.y?', '+b.y:'')
+  return year+', '+first+'–'+last
+ }
+ let full=raw.match(/^\d{4}[,\s]+([A-Za-z]+(?:\s+\d{1,2}(?:\s*[-–]\s*\d{1,2})?)?)$/)
+ if(full&&months.some(m=>full[1].toLowerCase().startsWith(m.toLowerCase())))return year+', '+full[1].replace(/\s*-\s*/g,'–')
+ return year
+}
+const sameName=(a,b)=>String(a||'').trim().toLowerCase()===String(b||'').trim().toLowerCase()
+// Expand abbreviated end-page numbers used by NLM/PubMed, while retaining
+// the original record and leaving standalone article identifiers unchanged.
+function formatPageRange(raw){
+ const text=String(raw??'').trim().replace(/^pp?\.\s*/i,'')
+ return text.split(/([,;])/).map(part=>{
+  const m=part.match(/^(\s*)([A-Za-z]{0,3})(\d+)\s*[-–—]+\s*([A-Za-z]{0,3})(\d+)(\s*)$/)
+  if(!m)return part.replace(/\s*[-–—]+\s*/g,'–')
+  const [,left,prefix,start,endPrefix,end,right]=m
+  // Different prefixes indicate separate pagination schemes: retain them.
+  if(endPrefix&&(!prefix||endPrefix.toLowerCase()!==prefix.toLowerCase()))
+   return left+prefix+start+'–'+endPrefix+end+right
+  let fullEnd=end
+  if(end.length<start.length){
+   const scale=10n**BigInt(end.length),first=BigInt(start),tail=BigInt(end)
+   let candidate=first/scale*scale+tail
+   if(candidate<first)candidate+=scale
+   fullEnd=candidate.toString().padStart(start.length,'0')
+  }
+  return left+prefix+start+'–'+(endPrefix||prefix)+fullEnd+right
+ }).join('')
+}
+// Distinguish explicit e-locators from ordinary page ranges. The inference is
+// deliberately restricted: a single number alone is not enough evidence.
+function articlePeriodical(r){const t=sourceType(r);return t==='article'||t==='inproceedings'&&!!r.journal}
+function normalizeArticleNumber(v){
+ return String(v??'').trim().replace(/^(?:article\s*(?:no\.?|number|#)?\s*[:#]?\s*|e[- ]?locator\s*[:#]?\s*)/i,'').trim().replace(/\.$/,'')
+}
+function articleNumberCandidate(r){
+ if(!articlePeriodical(r))return ''
+ const extra=r.extra||{},explicit=r.eid||extra['article-number']||extra.article_number||extra.articlenumber||extra.articleNumber||extra.elocationid||extra['elocation-id']||extra['electronic-location-id']
+ const pages=String(r.pages||'').trim()
+ if(r.pagination==='pages')return ''
+ if(explicit)return normalizeArticleNumber(explicit)
+ if(r.pagination==='article')return normalizeArticleNumber(pages)
+ if(/^(?:article(?:\s|:|#)|e[- ]?locator(?:\s|:|#))/i.test(pages))return normalizeArticleNumber(pages)
+ if(!/^(?:[eE]?\d+)$/.test(pages))return ''
+ const j=journalKey(cleanJournalTitle(r.journal)),y=Number(r.year)
+ const articleJournal=/^(frontiers in |bmc |plos )/.test(j)||['scientific reports','cognitive research principles and implications'].includes(j)
+ if(articleJournal)return pages
+ if(j==='behavioural brain research'&&y>=2020&&/^\d{6,}$/.test(pages))return pages
+ if(/^e\d{5,}$/i.test(pages))return pages
+ return ''
+}
+function normalizeImportedRecord(r){
+ if(!articlePeriodical(r))return r
+ const num=articleNumberCandidate(r)
+ if(num){
+  r.eid=num
+  if(r.pages&&normalizeArticleNumber(r.pages)===num){
+   r.extra=r.extra||{};r.extra.originalpages=r.pages;r.pages=''
+  }
+ }
+ return r
+}
+function articlePagination(r){
+ const id=articleNumberCandidate(r)
+ return id?'Article '+id:formatPageRange(r.pages||(r.pagination==='pages'?(r.extra?.originalpages||r.eid):''))
+}
+function formatIssue(r,journal){
+ let v=String(r.number||'').trim(),j=journalKey(journal)
+ if(!v)return ''
+ // Scientific Reports shows volume and article number, with no issue 1 on
+ // the published article. Do not suppress other journals' issue numbers.
+ if(j==='scientific reports'&&v==='1'&&articleNumberCandidate(r))return ''
+ // Publisher-verified case: Sage lists this split issue as issue 3.
+ if(j==='perceptual and motor skills'&&String(r.volume)==='94'&&/^3\s*(?:pt\.?|part)\s*1$/i.test(v))return '3'
+ // The Journal of Parkinson's Disease prints 3S, not the NLM token 3_suppl.
+ if(j==='journal of parkinsons disease'){
+  const m=v.match(/^(\d+)\s*[_ -]?\s*(?:suppl\.?|supplement)$/i)
+  if(m)return m[1]+'S'
+ }
+ // Preserve the distinction between a supplement to an issue and a volume
+ // supplement. Avoid stripping real part or supplement numbers.
+ v=v.replace(/_/g,' ').replace(/\s+/g,' ').trim()
+ let m=v.match(/^(\d+)\s+(?:suppl\.?|supplement)(?:\s*(\d+))?$/i)
+ if(m)return m[1]+', Suppl.'+(m[2]?' '+m[2]:'')
+ m=v.match(/^(?:suppl\.?|supplement)\s*(\d+)?$/i)
+ if(m)return 'Suppl.'+(m[1]?' '+m[1]:'')
+ m=v.match(/^(\d+)\s+(?:pt\.?|part)\s*(\d+)$/i)
+ if(m)return m[1]+', Pt. '+m[2]
+ return v
+}
+function thesisIsPublished(r){
+ const status=String(r.status||'').trim().toLowerCase()
+ return status!=='unpublished'&&(status==='published'||!!(r.archive||r.url||r.doi||r.publicationnumber))
+}
+function thesisRepositoryWarning(r){
+ if(!['phdthesis','thesis'].includes(sourceType(r))||!thesisIsPublished(r)||String(r.archive||'').trim())return ''
+ const who=(people(r.author)[0]?.last||'Thesis')+(r.year?' ('+r.year+')':'')
+ let hint=''
+ try{const host=new URL(r.url).hostname.toLowerCase();if(host==='ohiolink.edu'||host.endsWith('.ohiolink.edu'))hint=' For an OhioLINK record, enter “OhioLINK Electronic Theses and Dissertations Center” in Repository or database.'}catch{}
+ return who+': repository or database name is missing.'+hint
+}
+
+function reference(x){
+ let {r,authors,year,editors}=x
+ let type=sourceType(r),a=authorList(authors.map(n=>n.ref)),t=referenceTitle(r).replace(/\.$/,'')
+ let volume=r.volume||'',pages=formatPageRange(r.pages)
+ let journal=cleanJournalTitle(r.journal||''),book=r.booktitle||'',pub=r.publisher||'',ed=editionOf(r.edition||r.extra?.edition)
+ let issue=articlePeriodical(r)?formatIssue(r,journal):r.number||'',editorTag=editors.length>1?'(Eds.)':'(Ed.)'
+ if(x.edited)a+=' '+editorTag
+ let title=esc(t),source='',periodical=type==='article'||type==='inproceedings'&&journal
+ let standalone=['book','techreport','phdthesis','thesis','presentation','webpage','software','misc'].includes(type)
+ if(standalone)title=ital(t)
+ if(periodical){
+  let section=[ital(journal),ital(volume)+(issue?'('+esc(issue)+')':'')].filter(Boolean).join(', ')
+  let page=articlePagination(r)
+  source=[section,esc(page)].filter(Boolean).join(', ')
+ }else if(type==='incollection'||type==='inproceedings'){
+  let by=editors.length?esc(listNames(editors.map(n=>n.ed),'&',false)+' '+editorTag)+', ':''
+  let info=[ed,volume?'Vol. '+volume:'',pages?(pages.includes('–')?'pp. ':'p. ')+pages:''].filter(Boolean).join(', ')
+  source=(book?'In '+by+ital(sentence(book).replace(/\.$/,''))+(info?' ('+esc(info)+')':''):'')+(book&&pub?'. ':'')+esc(pub)
+ }else if(type==='phdthesis'||type==='thesis'){
+  let school=r.school||r.extra?.institution||pub,kind=type==='phdthesis'?'Doctoral dissertation':'Master’s thesis'
+  let archive=r.archive||'',published=thesisIsPublished(r)
+  let no=String(r.publicationnumber||'').replace(/^Publication\s+No\.?\s*/i,'').trim()
+  if(published&&no)title+=' (Publication No. '+esc(no)+')'
+  title+=published?' ['+esc(kind+(school?', '+school:''))+']':' [Unpublished '+kind.toLowerCase()+']'
+  source=esc(published?archive:school)
+ }else if(type==='webpage'){
+  let site=r.website||book||pub
+  source=authors.length===1&&sameName(authors[0].last,site)?'':esc(site)
+ }else if(type==='presentation'){
+  let desc=String(r.description||'Paper presentation').replace(/^\[|\]$/g,'')
+  title+=' ['+esc(sentence(desc))+']'
+  source=[r.conference||book,r.location||r.extra?.address].filter(Boolean).map(esc).join(', ')
+ }else if(type==='software'){
+  let v=String(r.version||r.extra?.version||'').replace(/^version\s+/i,'').trim()
+  if(v)title+=' (Version '+esc(v)+')'
+  let desc=String(r.description||'Computer software').replace(/^\[|\]$/g,'')
+  title+=' ['+esc(sentence(desc))+']'
+  source=authors.length===1&&sameName(authors[0].last,pub)?'':esc(pub)
+ }else{
+  let info=type==='techreport'&&issue?'Report No. '+issue:[ed,volume?'Vol. '+volume:''].filter(Boolean).join(', ')
+  if(info)title+=' ('+esc(info)+')'
+  source=authors.length===1&&sameName(authors[0].last,pub)?'':esc(pub)
+ }
+ const stop=v=>!v||/[.?!]$/.test(plain(v))?v:v+'.'
+ let date=esc(apaDate(r,year,type))
+ let first=a?end(esc(a))+' ('+date+'). '+stop(title):stop(title)+' ('+date+').'
+ let id=(r.doi||'').trim().replace(/^doi:\s*/i,'').replace(/^(?:https?:\/\/)?(?:dx\.)?doi\.org\//i,'')
+ let link=id?'https://doi.org/'+id:(r.url||'').trim()
+ if(!id&&periodical&&/(pubmed\.ncbi\.nlm\.nih\.gov|scopus\.com|ebscohost\.com|proquest\.com|jstor\.org|webofscience\.com|ovid\.com|search\.proquest\.com)/i.test(link))link=''
+ if(!id&&['phdthesis','thesis'].includes(type)&&/proquest\.com|ebscohost\.com/i.test(link))link=''
+ if(!id&&['thesis','phdthesis'].includes(type)&&String(r.status).toLowerCase()==='unpublished')link=''
+ return [first,source?stop(source):'',link&&/^https?:\/\//i.test(link)?'<a href="'+esc(link)+'">'+esc(link)+'</a>':''].filter(Boolean).join(' ')
+}
+function formatAPA(rows){
+const cmp=(a,b)=>a.localeCompare(b,'en',{sensitivity:'base',numeric:true})
+const strip=s=>s.replace(/^(the|an|a)\s+/i,'')
+let data=rows.map(r=>{
+let authors=people(r.author),editors=people(r.editor??r.extra?.editor),edited=!authors.length&&r.type==='book'&&editors.length>0
+if(edited)authors=editors
+let year=(String(r.year||r.date||'').match(/\b\d{4}\b/)||[])[0]||'n.d.',key=authors.map(n=>n.ref).join('|')||strip(r.title)
+return {r,authors,editors,edited,year,key,sortYear:year==='n.d.'?'':year,show:1}
+}).sort((a,b)=>cmp(a.key,b.key)||cmp(a.sortYear,b.sortYear)||cmp(dateOrder(a.r),dateOrder(b.r))||cmp(strip(a.r.title),strip(b.r.title)))
+let groups=new Map(),initials=new Map(),ambig=new Map()
+function add(map,key,item){if(!map.has(key))map.set(key,[]);map.get(key).push(item)}
+for(let x of data){
+add(groups,JSON.stringify([x.key,x.year]),x)
+let first=x.authors[0];if(first)add(initials,first.last,first.init)
+if(x.authors.length>=3)add(ambig,JSON.stringify([first.last.toLowerCase(),x.year]),x)
+}
+function letter(i){return (i>=26?letter(Math.floor(i/26)-1):'')+String.fromCharCode(97+i%26)}
+for(let a of groups.values())if(a.length>1)a.forEach((x,i)=>x.year+=(x.year==='n.d.'?'-':'')+letter(i))
+for(let a of ambig.values())for(let x of a)for(let y of a){
+if(x.key===y.key||x.year!==y.year)continue
+let k=0;while(k<x.authors.length&&k<y.authors.length&&x.authors[k].last===y.authors[k].last)k++
+x.show=Math.max(x.show,k+1)
+}
+function label(x,narrative){
+let a=x.authors.map(p=>p.last)
+if(!a.length){
+let t=titleCase(referenceTitle(x.r).replace(/[.]+$/,''))
+return ['article','incollection','inproceedings'].includes(sourceType(x.r))?'“'+esc(t)+'”':ital(t)
+}
+if(new Set(initials.get(a[0])).size>1&&x.authors[0].init)a[0]=x.authors[0].init+' '+a[0]
+if(a.length>=3&&a.length-x.show>=2)return esc(a.slice(0,x.show).join(', ')+(x.show>1?',':'')+' et al.')
+return esc(listNames(a,narrative?'and':'&',false))
+}
+let parts=new Map()
+for(let x of data){
+let p=label(x,false),key=JSON.stringify([x.key,p])
+if(!parts.has(key))parts.set(key,{p,n:label(x,true),dates:[]})
+parts.get(key).dates.push(x.year)
+}
+let lines=[...parts.values()];for(let line of lines)line.dates.sort((a,b)=>cmp(a.replace('n.d.',''),b.replace('n.d.','')))
+let par='('+lines.map(z=>(z.p.endsWith('”')?z.p.slice(0,-1)+',” ':z.p+', ')+esc(z.dates.join(', '))).join('; ')+')'
+let nar=listNames(lines.map(z=>z.n+' ('+esc(z.dates.join(', '))+')'),'and',false)
+let refs=data.map(reference)
+return [par,nar,refs.map(s=>'<p style="margin:0 0 0 0.5in;text-indent:-0.5in;line-height:200%;font-family:Times New Roman,serif;font-size:12pt">'+s+'</p>').join('')].map((rich,i)=>({rich,text:i===2?refs.map(plain).join('\n'):plain(rich)}))
+}
+function citation(r,m){let text=formatAPA([r])[m].text;return m?text:text.slice(1,-1)}
+function cite(rows){
+let formats=formatAPA(rows)
+const labels=['Parenthetical','Narrative','Reference List']
+modal('Copy citation','<div class="citationActions" role="group" aria-label="APA 7 copy formats">'+labels.map((name,i)=>'<button type="button" class="primary citationCopy" id="copyAPA'+i+'">'+icon('copy')+'<span>Copy '+name+'</span></button>').join('')+'</div><div class="citationPreviewLabel" id="previewLabel">Parenthetical preview</div><div id="result" class="apaPreview" tabindex="0" aria-labelledby="previewLabel"></div><p id="apaNote"></p><footer><span id="copyState" role="status" class="hint fill" aria-live="polite"></span><button type="button" id="rtf">Save formatted RTF</button></footer>')
+box.oncancel=e=>e.preventDefault()
+let state=$('copyState'),res=$('result'),previewLabel=$('previewLabel'),note=$('apaNote'),rtfButton=$('rtf'),current,latestAttempt=0
+const buttons=labels.map((_,i)=>$('copyAPA'+i)),timers=Array(3),attempts=Array(3).fill(0)
+function dialogIsCurrent(){return box.open&&$('result')===res}
+function showPreview(mode){
+ current=formats[mode];res.innerHTML=current.rich;res.scrollTop=0;state.textContent=''
+ previewLabel.textContent=labels[mode]+' preview'
+let notes=[]
+if(mode===2)notes.push('Review auto-converted titles, especially proper names and acronyms. In Word, paste with Keep Source Formatting to retain italics. Save formatted RTF if needed.')
+if(mode===2&&rows.some(r=>articlePeriodical(r)&&(!r.journal||!r.volume||!articlePagination(r))))notes.push('Verify journal, volume and pages or article number where available.')
+if(mode===2&&rows.some(r=>articlePeriodical(r)&&!r.pagination&&!articleNumberCandidate(r)&&/^\d+$/.test(String(r.pages||'').trim())))notes.push('A single number in a Pages field may be a page or an article identifier. Check the record and choose its pagination format if needed.')
+if(mode===2){let missing=rows.map(thesisRepositoryWarning).filter(Boolean);if(missing.length)notes.push(...missing)}
+if(mode===2&&rows.some(r=>['book','incollection'].includes(r.type)&&!r.publisher))notes.push('Check the publisher for books and chapters.')
+if(rows.some(r=>(!r.author&&!(r.type==='book'&&r.editor))||!(r.year||r.date)))notes.push('Some authors or dates are missing. Verify these fields.')
+if(mode===2&&rows.some(r=>sourceType(r)==='presentation'&&!(r.conference||r.booktitle)))notes.push('Check the conference name, presentation dates and location.');if(mode===2&&rows.some(r=>['phdthesis','thesis'].includes(sourceType(r))&&!(r.school||r.extra?.institution||r.publisher)))notes.push('Check the degree-granting institution.')
+if(rows.some(r=>r.type==='incollection'&&!(r.editor||r.extra?.editor)))notes.push('Check for missing chapter editors.')
+if(rows.length>1)notes.push('Citation order and year suffixes use this selection.')
+note.textContent=notes.join(' ')
+}
+showPreview(0)
+function richHTML(entry){
+ return '<!doctype html><html><head><meta charset="utf-8"></head><body><div style="font-size:12pt;font-family:Times New Roman,serif">'+entry.rich+'</div></body></html>'
+}
+function resetFeedback(mode){
+ clearTimeout(timers[mode])
+ const button=buttons[mode]
+ button.classList.remove('copied')
+ button.querySelector('span').textContent='Copy '+labels[mode]
+}
+function markCopied(mode){
+ resetFeedback(mode)
+ const button=buttons[mode]
+ button.classList.add('copied')
+ button.querySelector('span').textContent='Copied '+labels[mode]
+ timers[mode]=setTimeout(()=>resetFeedback(mode),5000)
+}
+async function copyFormat(mode){
+ const attempt=++latestAttempt
+ attempts[mode]=attempt
+ resetFeedback(mode)
+ showPreview(mode)
+ const entry=formats[mode],isRich=mode===2||entry.rich.includes('<i')
+ let styled=false
+ try{
+  if(typeof ClipboardItem!=='undefined'&&navigator.clipboard?.write){
+   await navigator.clipboard.write([new ClipboardItem({'text/plain':new Blob([entry.text],{type:'text/plain'}),'text/html':new Blob([richHTML(entry)],{type:'text/html'})})]);styled=true
+  }else if(!isRich&&navigator.clipboard?.writeText){await navigator.clipboard.writeText(entry.text)}
+  else throw Error('Use selection copy')
+ }catch{
+  if(!dialogIsCurrent()||attempt!==latestAttempt||entry!==current)return
+  let range=document.createRange();range.selectNodeContents(res);let selection=window.getSelection();selection.removeAllRanges();selection.addRange(range)
+  // Provide plain and rich MIME types even when using the compatibility copy path.
+  let supplied=false
+  const handler=e=>{if(e.clipboardData){e.clipboardData.setData('text/plain',entry.text);e.clipboardData.setData('text/html',richHTML(entry));e.preventDefault();supplied=true}}
+  document.addEventListener('copy',handler)
+  try{styled=document.execCommand('copy')}catch{}finally{document.removeEventListener('copy',handler)}
+  if(!styled){state.textContent='Select the preview and press Ctrl+C or ⌘C. For Word, you can also save the formatted RTF.';return}
+  styled=styled||supplied
+ }
+ if(!dialogIsCurrent()||attempts[mode]!==attempt)return
+ markCopied(mode)
+ if(attempt===latestAttempt)state.textContent=labels[mode]+(isRich?(styled?' copied with formatting. Paste with Keep Source Formatting.':' copied. Check Word formatting.'):' copied to clipboard.')
+}
+buttons.forEach((button,mode)=>button.onclick=()=>copyFormat(mode))
+rtfButton.onclick=()=>{
+ if(!confirm('Save the formatted reference list as an RTF file?'))return
+ latestAttempt++
+ showPreview(2)
+ const escapeRTF=value=>Array.from(String(value)).map(c=>{
+  if(c==='\\'||c==='{'||c==='}')return '\\'+c
+  if(c==='\n')return '\\line '
+  let n=c.charCodeAt(0)
+  if(c.length===2)return [...Array(c.length)].map((_,i)=>{let u=c.charCodeAt(i);return '\\u'+(u>32767?u-65536:u)+'?'}).join('')
+  return n>127?'\\u'+(n>32767?n-65536:n)+'?':c
+ }).join('')
+ function walk(n){
+  if(n.nodeType===3)return escapeRTF(n.nodeValue)
+  let children=Array.from(n.childNodes).map(walk).join('')
+  if(n.nodeName==='I'||n.nodeName==='EM')return '{\\i '+children+'}'
+  return children
+ }
+ let paragraphs=Array.from(res.querySelectorAll('p')).map(p=>'\\pard\\li720\\fi-720\\sl480\\slmult1\\sa0\\sb0 '+walk(p)+'\\par\n').join('')
+ downloadFile('OhCite_References.rtf','{\\rtf1\\ansi\\deff0{\\fonttbl{\\f0 Times New Roman;}}\\f0\\fs24\\uc1\n'+paragraphs+'}','application/rtf')
+ state.textContent='Formatted reference list prepared for Word.'
+}
+
+}
+
+render()
+restoreRoute()
+</script></html>
